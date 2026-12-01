@@ -19,31 +19,24 @@
           alt="Hong Debo and Fu Cai Gui"
         />
 
-        <p class="sign">Dear Delegates,</p>
+        <p class="sign">Dear Student Delegates and Educators,</p>
 
-        <p>Greetings from the ISYF 2027 Student Organising Committee! We are Debo and Cai Gui, Co-Chairpersons, and we are delighted to welcome you to the 19th International Science Youth Forum (ISYF) @ Hwa Chong Institution, from 5 to 7 January 2027.</p>
+        <p>Welcome to the 19th International Science Youth Forum (ISYF) @ Hwa Chong Institution, from 5 to 7 January 2027!</p>
 
-        <p>Over 3 days, you will learn from leading scientists in lectures, Dialogues and Masterclasses, get hands-on in our STEM Workshop and Team Challenge, visit research facilities on Learning Journeys, and share your own work at the Poster Exhibition. Along the way, you will make friends across schools through the Amazing Race, Secret Penpal and more.</p>
+        <p>For three days, ISYF brings together young scientists from across the nation. Through lectures, masterclasses, hands-on activities, and shared experiences around Singapore, ISYF gives delegates and educators the chance to learn from leading minds, exchange ideas, and build friendships that reach far beyond the forum.</p>
 
-        <p>This year's theme is "Inspiring Discovery, Connecting Humanity." Every breakthrough rests on the work of those who came before, and it matters only once others share, challenge and build on it. We hope ISYF 2027 lets you see this up close, and that you leave inspired and ready to inspire others.</p>
+        <p>This year’s theme is “Inspiring Discovery, Connecting Humanity.”</p>
 
-        <p>Do keep a lookout for 3 more emails from us</p>
-        <ol>
-          <li>Amazing Race, Secret Penpal, Poster Exhibition, and your Learning Journey and Dialogues and Masterclasses (DnM) choices</li>
-          <li>Packing list and check-in details</li>
-          <li>Administrative and Research Sharing reminders</li>
-        </ol>
+        <p>Discovery begins with inspiration: a lecturer who makes a concept come alive, a speaker whose story stays with you, a peer whose question changes how you see a problem. But discovery does not end with the person who makes it. Every breakthrough rests on the work of those who came before, and it only matters once it is shared, challenged, and built upon by others. In this way, inspiration leads to discovery, discovery connects people, and those connections inspire the next generation of questions.</p>
 
-        <p>
-          Do follow our Instagram
-          <a :href="socials.instagram.url" target="_blank" rel="noopener">{{ socials.instagram.handle }}</a>
-          for updates!
-        </p>
+        <p>Few fields show this as clearly as science, which crosses borders more easily than almost anything else we do. ISYF is the chance to see that up close.</p>
 
-        <p>We look forward to meeting you soon!</p>
+        <p>So come curious, and come ready to connect. Be inspired by the speakers and scientists you meet, but also be the inspiration for someone else, whether through a question you ask, an idea you share, or a conversation over lunch. The most meaningful discoveries of this forum may well be the people you meet along the way.</p>
+
+        <p>We are so glad you are here, and we cannot wait to explore, learn, and discover alongside you.</p>
 
         <p class="sign">
-          Warm regards,<br />
+          With warm regards,<br />
           Hong Debo and Fu Cai Gui<br />
           Co-Chairpersons<br />
           ISYF 2027 Student Organising Committee
@@ -147,10 +140,6 @@
 
 .sign {
   font-style: italic;
-}
-
-.letter ol {
-  margin-top: -0.5rem;
 }
 
 /* ========== HIGHLIGHTS ========== */
