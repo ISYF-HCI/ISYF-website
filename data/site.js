@@ -3,7 +3,7 @@
 import { upcoming } from "./editions.js";
 
 export const socials = {
-  instagram: { url: "https://www.instagram.com/isyf.2026/", handle: "@isyf.2026" },
+  instagram: { url: "https://www.instagram.com/isyf2027/", handle: "@isyf2027" },
   youtube: { url: "https://www.youtube.com/channel/UCs9CbJcxC2x8OPYiNx5QDTg", handle: "@isyfsg" },
   email: "reach_isyf@hci.edu.sg",
 };
