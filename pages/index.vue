@@ -1,7 +1,7 @@
 <template>
   <div class="home">
     <a class="announce" :href="useBase(`${upcoming.year}`)">
-      <span class="announce-tag">Coming soon</span>
+      <span class="announce-tag">5-7 Jan {{ upcoming.year }}</span>
       <span>ISYF {{ upcoming.year }}<span class="announce-long">, the {{ ordinal(upcoming.edition) }} International Science Youth Forum</span></span>
       <ArrowIcon />
     </a>
@@ -48,10 +48,8 @@
       </li>
     </ul>
 
-    <section class="ruled split">
-      <div class="split-head">
-        <h2>What is ISYF?</h2>
-      </div>
+    <section class="ruled about">
+      <h2>What is ISYF?</h2>
       <div>
         <p>
           The International Science Youth Forum (ISYF) @ Singapore is a science
@@ -431,6 +429,11 @@
   .split {
     grid-template-columns: 1fr;
   }
+}
+
+/* Heading above the text so the section uses the full width */
+.about > div > p {
+  max-width: 68ch;
 }
 
 /* ========== GOALS ========== */
