@@ -258,7 +258,7 @@ const days = [
       { time: "0830 – 0900", name: "Opening Ceremony", type: "ceremony", desc: "Opening address by the Co-Chairpersons, followed by a briefing on the schedule and safety." },
       { time: "0900 – 1000", name: "Icebreakers", type: "fun", desc: "Games such as Spice Potato, 50/50 and What's in the Box to meet your group." },
       { time: "1000 – 1030", name: "Preparation for Dialogues and Masterclasses", type: "rest" },
-      { time: "1030 – 1200", name: "Dialogues and Masterclasses", type: "learn", desc: "Small-group sessions with local scientists." },
+      { time: "1030 – 1200", name: "Dialogues and Masterclasses", type: "learn", desc: "Small-group sessions with Chen Xiaodong, Liu Bin, Wee Hwee Lin, Li Jingmei and Jason Png." },
       { time: "1200 – 1300", name: "Lunch", type: "rest" },
       { time: "1300 – 1500", name: "STEM Lecture (Physical Science)", type: "learn", desc: "A demonstration lecture on nanoparticles by Prof Sow Chorng Haur, with a Kahoot quiz." },
       { time: "1500 – 1530", name: "Learning Journey briefing", type: "learn", desc: "A briefing for Day 2, with readings and guided questions to prepare." },
