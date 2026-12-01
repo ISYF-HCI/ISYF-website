@@ -247,10 +247,5 @@ const highlights = [
     title: "Keynote Lecture and Poster Exhibition",
     text: "Hear the Keynote Lecture by Professor Pat Hanrahan, then present your research to scientists, educators and fellow delegates.",
   },
-  {
-    day: "All 3 days",
-    title: "Friends across schools",
-    text: "The Amazing Race, Team Challenge, Secret Penpal and a Closing Ceremony and Dinner at HortPark.",
-  },
 ];
 </script>
