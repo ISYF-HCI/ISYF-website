@@ -10,7 +10,7 @@
         <img :src="useBase(`images/profiles/speakers/${person.image}`)" :alt="person.name" loading="lazy" />
         <div>
           <h3>{{ person.name }}</h3>
-          <p class="honour">{{ person.honour }}</p>
+          <p v-if="person.honour" class="honour">{{ person.honour }}</p>
           <p v-for="para in person.bio" :key="para">{{ para }}</p>
         </div>
       </li>
