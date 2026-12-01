@@ -11,7 +11,7 @@
       <ul class="legend" aria-hidden="true">
         <li v-for="(label, type) in kinds" :key="type"><span class="swatch" :class="type"></span>{{ label }}</li>
       </ul>
-      <div class="glance-days">
+      <div class="glance-days" :style="{ '--slots': totalSlots }">
         <div v-for="day in days" :key="day.title" class="glance-day">
           <h3>{{ day.title }}<span>{{ day.date.split(", ")[1].replace(" 2027", "") }}</span></h3>
           <ol>
@@ -20,7 +20,7 @@
               :key="item.time + item.name"
               class="block"
               :class="item.type"
-              :style="{ '--m': minutes(item.time) }"
+              :style="slotStyle(item.time)"
             >
               <span class="block-time">{{ item.time.split(" – ")[0] }}</span>
               <span class="block-name">{{ item.name }}</span>
@@ -47,7 +47,12 @@
       </ol>
     </section>
 
-    <SpeakerProfiles :groups="speakers" />
+    <section class="ruled">
+      <p class="more">
+        Who is speaking?
+        <a :href="useBase(`${year}/profiles`)">Meet the scientists on the Profiles page</a>.
+      </p>
+    </section>
   </div>
 </template>
 
@@ -121,24 +126,25 @@ h1 {
   --fg: var(--ink-mute);
 }
 
+/* Every day shares one time scale (a row per 15 minutes from the earliest
+   start), so the same time sits at the same height in each column and a
+   block's height matches the length of its session */
 .glance-day ol {
-  display: flex;
-  flex-direction: column;
-  gap: 3px;
+  display: grid;
+  grid-template-rows: repeat(var(--slots), 1.375rem);
   list-style: none;
   padding: 0;
   margin: 0;
 }
 
-/* Taller blocks are longer sessions */
 .block {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: 0.125rem;
-  min-height: max(2.75rem, calc(var(--m) * 0.045rem));
-  margin: 0;
-  padding: 0.375rem 0.75rem;
+  gap: 0.0625rem;
+  margin: 0 0 3px;
+  padding: 0.25rem 0.75rem;
+  overflow: hidden;
   border-radius: 2px;
   font-size: 14px;
   line-height: 1.3;
@@ -164,6 +170,11 @@ h1 {
   .glance-days {
     grid-template-columns: 1fr;
   }
+}
+
+.more {
+  margin: 0;
+  --fg: var(--ink-soft);
 }
 
 /* ========== SPLIT SECTIONS ========== */
@@ -228,9 +239,8 @@ h1 {
 </style>
 
 <script setup>
-import SpeakerProfiles from "~/components/speakerProfiles.vue";
+import { useBase } from "~/composables/useBase";
 import { upcoming } from "~/data/editions";
-import { speakers } from "~/data/speakers";
 
 useHead({ title: `Programme · ISYF ${upcoming.year}` });
 
@@ -243,11 +253,6 @@ const kinds = {
   rest: "Meals and breaks",
 };
 
-// Length of a session in minutes, from "0800 – 0830"
-const minutes = (time) => {
-  const [start, end] = time.split(" – ").map((t) => +t.slice(0, 2) * 60 + +t.slice(2));
-  return end - start;
-};
 
 const days = [
   {
@@ -291,4 +296,17 @@ const days = [
     ],
   },
 ];
+
+// Place each session on a shared 15-minute grid, from "0800 – 0830"
+const toMinutes = (t) => +t.slice(0, 2) * 60 + +t.slice(2);
+const span = (time) => time.split(" – ").map(toMinutes);
+const allTimes = days.flatMap((d) => d.items.map((i) => span(i.time)));
+const dayStart = Math.min(...allTimes.map(([s]) => s));
+const dayEnd = Math.max(...allTimes.map(([, e]) => e));
+const SLOT = 15;
+const totalSlots = Math.ceil((dayEnd - dayStart) / SLOT);
+const slotStyle = (time) => {
+  const [start, end] = span(time);
+  return { gridRow: `${(start - dayStart) / SLOT + 1} / ${(end - dayStart) / SLOT + 1}` };
+};
 </script>
