@@ -10,6 +10,7 @@
         <img :src="useBase(`images/profiles/speakers/${person.image}`)" :alt="person.name" loading="lazy" />
         <div>
           <h3>{{ person.name }}</h3>
+          <p v-for="affiliation in person.affiliations" :key="affiliation" class="affiliation">{{ affiliation }}</p>
           <p v-if="person.honour" class="honour">{{ person.honour }}</p>
           <p v-for="para in person.bio" :key="para">{{ para }}</p>
         </div>
@@ -68,6 +69,10 @@
   font-size: 18px;
   line-height: 1.35;
   letter-spacing: 0;
+}
+
+.speakers .affiliation {
+  margin: 0.25rem 0 0;
 }
 
 .speakers .honour {
