@@ -276,7 +276,7 @@ const days = [
     items: [
       { time: "0800 – 1000", name: "STEM Workshops", type: "learn", desc: "A murder mystery workshop in the school laboratories, using DNA fingerprinting and forensic analysis." },
       { time: "1000 – 1030", name: "Preparation for Dialogues and Masterclasses", type: "rest" },
-      { time: "1030 – 1200", name: "Dialogues and Masterclasses", type: "learn", desc: "Masterclasses with Tim Hunt, Leslie Valiant and Thomas Cech." },
+      { time: "1030 – 1200", name: "Dialogues and Masterclasses", type: "learn", desc: "Masterclasses with Tim Hunt and Thomas Cech. Leslie Valiant’s participation is to be confirmed." },
       { time: "1200 – 1300", name: "Lunch", type: "rest" },
       { time: "1300 – 1645", name: "STEM in Action: Learning Journeys", type: "learn", desc: "Visits to workshops at NUS, Singapore Zoo and Bird Paradise behind the scenes, the Hyundai Motor Group Innovation Center Singapore and the Model Factory at SIMTech." },
       { time: "1700 – 1800", name: "Reflection", type: "learn", desc: "Groups reflect on their Learning Journey and prepare a short presentation." },
@@ -290,7 +290,7 @@ const days = [
       { time: "0930 – 1100", name: "Team Challenge", type: "fun", desc: "Teams compete in an egg drop and bridge building." },
       { time: "1100 – 1200", name: "Lunch", type: "rest", desc: "Penpals are revealed and have lunch together." },
       { time: "1200 – 1245", name: "Change into formal clothes", type: "rest", desc: "White shirt with blazer or school uniform." },
-      { time: "1300 – 1500", name: "Keynote Lecture and Q&A", type: "ceremony", desc: "Keynote by Pat Hanrahan, followed by a Q&A with student moderators." },
+      { time: "1300 – 1500", name: "Keynote Lecture and Q&A", type: "ceremony", desc: "Keynote lecture followed by a Q&A with student moderators. Pat Hanrahan’s participation is to be confirmed." },
       { time: "1500 – 1600", name: "Poster Exhibition", type: "learn", desc: "Delegates present their posters outside the College Auditorium." },
       { time: "1600 – 1930", name: "Closing Ceremony and Dinner", type: "ceremony", desc: "The Inspiring Spaces Challenge, closing speeches, prize giving and a buffet dinner at HortPark." },
     ],

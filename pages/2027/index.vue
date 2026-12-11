@@ -235,7 +235,7 @@ const highlights = [
   {
     day: "Days 1 and 2",
     title: "Dialogues and Masterclasses",
-    text: "Small-group sessions with local scientists, and Masterclasses with Nobel laureates and Turing Award winners.",
+    text: "Small-group sessions with local scientists and masterclasses with Nobel laureates.",
   },
   {
     day: "Day 2",
@@ -245,7 +245,7 @@ const highlights = [
   {
     day: "Day 3",
     title: "Keynote Lecture and Poster Exhibition",
-    text: "Hear the Keynote Lecture by Professor Pat Hanrahan, then present your research to scientists, educators and fellow delegates.",
+    text: "Attend the keynote lecture, then present your research to scientists, educators and fellow delegates. The keynote speaker is to be confirmed.",
   },
 ];
 </script>
