@@ -5,6 +5,7 @@
 
     <section v-for="team in teams" :key="team.id" :aria-labelledby="team.id" class="ruled">
       <h2 :id="team.id">{{ team.name }}</h2>
+      <p class="team-description">{{ team.description }}</p>
       <figure class="team-photo">
         <img
           :src="useBase(`images/profiles/organising-team/${upcoming.year}/${team.id}.webp`)"
@@ -41,6 +42,7 @@ const teams = [
   {
     id: "admin-and-operations",
     name: "Admin and Operations",
+    description: "The Admin & Operations team are dedicated individuals who work tirelessly to ensure your ISYF experience is smooth and seamless. They orchestrate and tie events together behind the scenes to bring you a truly fulfilling experience!",
     width: 1317,
     height: 1200,
     pictured: [
@@ -56,6 +58,7 @@ const teams = [
   {
     id: "ceremonies",
     name: "Ceremonies",
+    description: "The Ceremonies team brings everyone together for the Opening Ceremony, Keynote Lecture and Q&A, and Closing Ceremony and Dinner. The keynote gives you a chance to hear from a leading scientist and ask questions during a student-moderated Q&A. We’ll close the forum with prize giving and dinner at HortPark.",
     width: 1440,
     height: 1080,
     pictured: [
@@ -70,6 +73,7 @@ const teams = [
   {
     id: "dialogues-and-masterclasses",
     name: "Dialogues and Masterclasses",
+    description: "The Dialogues & Masterclasses team connects you with scientists, including Nobel laureates, in small-group sessions. You’ll have a chance to ask about their research, hear how they got started and explore new perspectives.",
     width: 900,
     height: 1200,
     pictured: [
@@ -85,6 +89,7 @@ const teams = [
   {
     id: "media-and-publications",
     name: "Media and Publications",
+    description: "The Media & Publications team keeps you informed through the ISYF website, Instagram and student handbook. They also design the forum merchandise and capture moments from across the three days.",
     width: 1150,
     height: 1200,
     pictured: [
@@ -103,6 +108,7 @@ const teams = [
   {
     id: "recreational-activities",
     name: "Recreational Activities",
+    description: "The Recreational Activities team plans the icebreakers and the Amazing Race around Hwa Chong Institution. You’ll solve challenges with your group and get to know students from other schools.",
     width: 1440,
     height: 1080,
     pictured: [
@@ -120,6 +126,7 @@ const teams = [
   {
     id: "science-activities",
     name: "Science Activities",
+    description: "The Science Activities team brings science to life through STEM lectures, hands-on workshops and Learning Journeys. You’ll use forensic science to solve a mystery and see how researchers and engineers work at sites around Singapore.",
     width: 1440,
     height: 1080,
     pictured: [
@@ -144,6 +151,11 @@ h1 {
 
 .lede {
   margin-bottom: 2.5rem;
+}
+
+.team-description {
+  max-width: 72ch;
+  margin: 0 0 1.25rem;
 }
 
 .team-photo {
