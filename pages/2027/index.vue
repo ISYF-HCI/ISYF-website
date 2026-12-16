@@ -13,17 +13,19 @@
       <section class="ruled letter" aria-labelledby="letter-title">
         <h2 id="letter-title">A message from our Co-Chairpersons</h2>
 
-        <img
-          class="cochairs-photo"
-          :src="useBase('images/profiles/organising-team/co-chairpersons-2027.webp')"
-          alt="Hong Debo and Fu Cai Gui"
-        />
+        <figure class="cochairs-photo">
+          <img
+            :src="useBase('images/profiles/organising-team/co-chairpersons-2027.webp')"
+            alt="The ISYF 2027 Co-Chairpersons standing back to back at Hwa Chong Institution"
+          />
+          <figcaption>Hong Debo (left) and Fu Cai Gui (right)</figcaption>
+        </figure>
 
         <p class="sign">Dear Student Delegates and Educators,</p>
 
         <p>Welcome to the 19th International Science Youth Forum (ISYF) @ Hwa Chong Institution, from 5 to 7 January 2027!</p>
 
-        <p>For three days, ISYF brings together young scientists from across the nation. Through lectures, masterclasses, hands-on activities, and shared experiences around Singapore, ISYF gives delegates and educators the chance to learn from leading minds, exchange ideas, and build friendships that reach far beyond the forum.</p>
+        <p>For three days, ISYF brings together student delegates from across Singapore. Through lectures, masterclasses, hands-on activities, and shared experiences around Singapore, ISYF gives delegates and educators the chance to learn from leading minds, exchange ideas, and build friendships that reach far beyond the forum.</p>
 
         <p>This year’s theme is “Inspiring Discovery, Connecting Humanity.”</p>
 
@@ -124,10 +126,20 @@
 }
 
 .cochairs-photo {
+  margin: 0.5rem 0 1.5rem;
+}
+
+.cochairs-photo img {
   display: block;
   width: 100%;
-  margin: 0.5rem 0 1.5rem;
   border-radius: 2px;
+}
+
+.cochairs-photo figcaption {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  text-align: center;
+  color: var(--ink-soft);
 }
 
 @media screen and (min-width: 900px) {
@@ -240,12 +252,12 @@ const highlights = [
   {
     day: "Day 2",
     title: "STEM Workshop and Learning Journeys",
-    text: "Solve a murder mystery with DNA fingerprinting, then go behind the scenes at research facilities around Singapore.",
+    text: "Solve a murder mystery with DNA fingerprinting. Go behind the scenes at research facilities around Singapore.",
   },
   {
     day: "Day 3",
     title: "Keynote Lecture and Poster Exhibition",
-    text: "Attend the keynote lecture, then present your research to scientists, educators and fellow delegates. The keynote speaker is to be confirmed.",
+    text: "Attend the keynote lecture. Present your research to scientists, educators and fellow delegates at the Poster Exhibition. The keynote speaker is to be confirmed.",
   },
 ];
 </script>
