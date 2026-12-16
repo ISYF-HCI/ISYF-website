@@ -2,7 +2,7 @@ import { upcoming } from "./data/editions.js";
 import { legacyRedirects, upcomingSections } from "./data/site.js";
 
 const description =
-  "The International Science Youth Forum (ISYF) @ Singapore brings young scientists from around the world together with Nobel laureates and eminent scientists. Hosted by Hwa Chong Institution since 2009.";
+  "The International Science Youth Forum (ISYF) @ Singapore brings student delegates together with Nobel laureates and eminent scientists. Hosted by Hwa Chong Institution since 2009.";
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
 export default defineNuxtConfig({

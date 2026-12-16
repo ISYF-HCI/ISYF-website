@@ -26,7 +26,7 @@
       <section class="ruled">
         <h2>The next chapter</h2>
         <p>
-          Since {{ firstYear }}, ISYF has brought young scientists from around the
+          Since {{ firstYear }}, ISYF has brought student delegates from around the
           world to Singapore to meet Nobel laureates and eminent scientists, share
           their research and make friends across cultures. Planning for the
           {{ ordinal(upcoming.edition) }} edition is under way<template v-if="upcoming.theme">,

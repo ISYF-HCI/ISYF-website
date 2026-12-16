@@ -4,7 +4,7 @@
     <p class="lede">
       From the first forum in {{ firstYear }} to the
       {{ ordinal(upcoming.edition) }} edition in {{ upcoming.year }}, every ISYF
-      has gathered young scientists around a theme, and around the Nobel
+      has gathered student delegates around a theme, and around the Nobel
       laureates and eminent scientists who came to share their journeys. Here is how the story
       has unfolded.
     </p>
