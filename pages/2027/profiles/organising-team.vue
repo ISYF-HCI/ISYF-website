@@ -5,7 +5,6 @@
 
     <section v-for="team in teams" :key="team.id" :aria-labelledby="team.id" class="ruled">
       <h2 :id="team.id">{{ team.name }}</h2>
-      <p class="team-description">{{ team.description }}</p>
       <figure class="team-photo">
         <img
           :src="useBase(`images/profiles/organising-team/${upcoming.year}/${team.id}.webp`)"
@@ -16,16 +15,13 @@
           decoding="async"
         />
         <figcaption>
-          <p class="caption-label">Left to right</p>
-          <ol>
-            <li v-for="person in team.pictured" :key="person">{{ person }}</li>
-          </ol>
-          <template v-if="team.notPictured.length">
-            <p class="caption-label">Not pictured</p>
-            <ul>
-              <li v-for="person in team.notPictured" :key="person">{{ person }}</li>
-            </ul>
-          </template>
+          <p>{{ team.description }}</p>
+          <p>
+            <strong>Left to right:</strong> {{ team.pictured.join(", ") }}
+          </p>
+          <p v-if="team.notPictured.length">
+            <strong>Not pictured:</strong> {{ team.notPictured.join(", ") }}
+          </p>
         </figcaption>
       </figure>
     </section>
@@ -153,11 +149,6 @@ h1 {
   margin-bottom: 2.5rem;
 }
 
-.team-description {
-  max-width: 72ch;
-  margin: 0 0 1.25rem;
-}
-
 .team-photo {
   display: grid;
   grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
@@ -173,22 +164,15 @@ h1 {
   border-radius: 2px;
 }
 
-.caption-label {
-  margin: 0 0 0.5rem;
+figcaption strong {
   font-weight: 600;
 }
 
-.team-photo ol,
-.team-photo ul {
-  margin: 0;
-  padding-inline-start: 1.5rem;
+figcaption p:last-child {
+  margin-bottom: 0;
 }
 
-.team-photo ol + .caption-label {
-  margin-top: 1.25rem;
-}
-
-@media (max-width: 680px) {
+@media (max-width: 800px) {
   .team-photo {
     grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
