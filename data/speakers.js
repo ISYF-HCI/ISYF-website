@@ -80,8 +80,15 @@ export const speakers = [
         ],
       },
       {
+        name: "Professor Avi Wigderson",
+        initials: "AW",
+        honour: "ACM A.M. Turing Award (2023) and Abel Prize (2021)",
+        bio: ["Participation to be confirmed."],
+      },
+      {
         name: "Thomas R. Cech, Ph.D.",
         image: "thomas-cech.webp",
+        imagePosition: "78% center",
         affiliations: [
           "Distinguished Professor of Biochemistry, Univ. of Colorado Boulder",
           "Investigator, Howard Hughes Medical Institute",

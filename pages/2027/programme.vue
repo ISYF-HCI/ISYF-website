@@ -16,11 +16,11 @@
           <h3>{{ day.title }}<span>{{ day.date.split(", ")[1].replace(" 2027", "") }}</span></h3>
           <ol>
             <li
-              v-for="item in day.items"
+              v-for="(item, index) in day.items"
               :key="item.time + item.name"
               class="block"
               :class="item.type"
-              :style="slotStyle(item.time)"
+              :style="slotStyle(item.time, day.items[index + 1]?.time)"
             >
               <span class="block-time">{{ item.time.split(" – ")[0] }}</span>
               <span class="block-name">{{ item.name }}</span>
@@ -127,8 +127,8 @@ h1 {
 }
 
 /* Every day shares one time scale (a row per 15 minutes from the earliest
-   start), so the same time sits at the same height in each column and a
-   block's height matches the length of its session */
+   start), so the same time sits at the same height in each column and each
+   block extends to the next start time */
 .glance-day ol {
   display: grid;
   grid-template-rows: repeat(var(--slots), 1.375rem);
@@ -276,7 +276,7 @@ const days = [
     items: [
       { time: "0800 – 1000", name: "STEM Workshops", type: "learn", desc: "A murder mystery workshop in the school laboratories, using DNA fingerprinting and forensic analysis." },
       { time: "1000 – 1030", name: "Preparation for Dialogues and Masterclasses", type: "rest" },
-      { time: "1030 – 1200", name: "Dialogues and Masterclasses", type: "learn", desc: "Masterclasses with Tim Hunt and Thomas Cech." },
+      { time: "1030 – 1200", name: "Dialogues and Masterclasses", type: "learn", desc: "Masterclasses with Tim Hunt and Thomas Cech. Avi Wigderson’s participation is to be confirmed." },
       { time: "1200 – 1300", name: "Lunch", type: "rest" },
       { time: "1300 – 1645", name: "STEM in Action: Learning Journeys", type: "learn", desc: "Learning Journeys include workshops at NUS, behind-the-scenes tours of Singapore Zoo and Bird Paradise, and visits to the Hyundai Motor Group Innovation Center Singapore and the Model Factory at SIMTech." },
       { time: "1700 – 1800", name: "Reflection", type: "learn", desc: "Groups reflect on their Learning Journey and prepare a short presentation." },
@@ -305,8 +305,9 @@ const dayStart = Math.min(...allTimes.map(([s]) => s));
 const dayEnd = Math.max(...allTimes.map(([, e]) => e));
 const SLOT = 15;
 const totalSlots = Math.ceil((dayEnd - dayStart) / SLOT);
-const slotStyle = (time) => {
-  const [start, end] = span(time);
+const slotStyle = (time, nextTime) => {
+  const [start, finish] = span(time);
+  const end = nextTime ? span(nextTime)[0] : finish;
   return { gridRow: `${(start - dayStart) / SLOT + 1} / ${(end - dayStart) / SLOT + 1}` };
 };
 </script>

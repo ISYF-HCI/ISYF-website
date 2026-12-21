@@ -151,7 +151,7 @@ h1 {
 
 .team-photo {
   display: grid;
-  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  grid-template-columns: minmax(0, 42fr) minmax(0, 58fr);
   align-items: start;
   gap: 2rem;
   margin: 0;
@@ -176,6 +176,11 @@ figcaption p:last-child {
   .team-photo {
     grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
+  }
+
+  .team-photo img {
+    width: 70%;
+    justify-self: center;
   }
 }
 </style>
