@@ -26,7 +26,7 @@
       </section>
 
       <section>
-        <h2>ORGANISER & SPONSOR</h2>
+        <h2>ORGANISER AND SPONSOR</h2>
         <div class="organizers">
           <figure>
             <img :src="useBase('images/logos/hc_logo.png')" alt="Hwa Chong Institution" />

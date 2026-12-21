@@ -2,22 +2,29 @@
   <Masthead>
     <h1>About ISYF 2026</h1>
     <h3>
-      About the event theme and goals!
+      Our theme and goals
     </h3>
   </Masthead>
 
   <main>
     <section>
       <h2>
-        This Year's Theme:
+        This year’s theme
         <PrimaryHighlight>
           Curiosity Unlocked: How Questions Drive Discovery in the Age of AI
         </PrimaryHighlight>
       </h2>
 
       <p>
-        Throughout history, scientific progress has been driven not only by the pursuit of solutions such as curing deadly diseases, improving living conditions, or deepening our understanding of the natural world, but also by the courage to ask profound and often disruptive questions. In today’s era of machine learning and automated systems, it is precisely this courage to ask such questions that crucially underscores the enduring power of human curiosity. From Newton’s reflections on the force of gravity to Franklin’s breakthroughs in molecular biology, many of the greatest advances began not with answers, but with inquiry.<br><br>As artificial intelligence expands our capacity to analyse data and generate ideas, we must safeguard the uniquely human ability to question, doubt, and imagine. Indeed, curiosity lies at the heart of many transformative scientific breakthroughs.
-
+        Many scientific advances begin with a question. What makes objects
+        fall to the ground? What does the structure of DNA tell us about how
+        it works? From Newton’s work on gravity to Rosalind Franklin’s research
+        in molecular biology, curiosity has shaped how we understand nature.
+      </p>
+      <p>
+        Artificial intelligence gives us new ways to analyse data and generate
+        ideas. We still need to decide which questions to ask, challenge our
+        assumptions and imagine other explanations.
       </p>
     </section>
 

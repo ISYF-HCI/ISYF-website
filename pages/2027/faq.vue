@@ -2,8 +2,8 @@
   <div>
     <h1>FAQ</h1>
     <p class="lede">
-      We know you're bound to have many questions about ISYF, so we compiled a
-      list of the most important questions about your experience!
+      We’ve put together answers to frequently asked questions about ISYF
+      to help you prepare for the forum.
     </p>
 
     <section v-for="(section, s) in questions" :key="section.title" class="ruled split">
@@ -166,7 +166,7 @@ const questions = [
     items: [
       {
         q: "Who are we?",
-        a: `The ISYF student organizing committee is made up of friendly, fun and caring facilitators from the Students' Science Research Club and other selected students from Hwa Chong Institution, Singapore. We are guided by a team of dedicated teachers from Hwa Chong Institution and we're excited to have you here for the ${ordinal(upcoming.edition)} iteration of ISYF!`,
+        a: `The ISYF Student Organising Committee comprises members of the Students’ Science Research Club (SSRC) and other selected students from Hwa Chong Institution. With support from our teachers, we’re excited to welcome you to the ${ordinal(upcoming.edition)} edition of ISYF!`,
       },
       {
         q: `What is the theme of ISYF ${year}?`,
@@ -174,7 +174,7 @@ const questions = [
       },
       {
         q: "Will I get to meet Nobel laureates and eminent scientists?",
-        a: `Yes! Conversations with distinguished scientists are at the heart of ISYF. Through lectures, Masterclasses and dialogue sessions, Nobel laureates and eminent scientists will share their research and life journeys, and you will have the chance to pose your own questions to them. The speakers for ISYF ${year} will be announced on our Profiles page.`,
+        a: `Yes! During lectures, masterclasses and dialogues, Nobel laureates and other leading scientists will share their research and tell you how they began their careers. You’ll have time to ask your own questions. Visit the ${link(useBase(`${year}/profiles`), "Profiles page")} for the latest speaker information.`,
       },
     ],
   },
@@ -183,7 +183,7 @@ const questions = [
     items: [
       {
         q: "Who can I contact if I have more questions?",
-        a: `For general enquiries, email us at ${mail(contact.email)}. You can also reach the student organising committee at ${mail(socials.email)}, or follow us on Instagram at ${link(socials.instagram.url, socials.instagram.handle)} for the latest updates.`,
+        a: `For general enquiries, email us at ${mail(contact.email)}. You can also reach the Student Organising Committee at ${mail(socials.email)}, or follow us on Instagram at ${link(socials.instagram.url, socials.instagram.handle)} for the latest updates.`,
       },
     ],
   },

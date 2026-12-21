@@ -23,17 +23,15 @@
 
         <p>Welcome to the 19th International Science Youth Forum (ISYF) @ Hwa Chong Institution, from 5 to 7 January 2027!</p>
 
-        <p>For three days, ISYF brings together young scientists from across the nation. Through lectures, masterclasses, hands-on activities, and shared experiences around Singapore, ISYF gives delegates and educators the chance to learn from leading minds, exchange ideas, and build friendships that reach far beyond the forum.</p>
+        <p>Over three days, young scientists from across Singapore will meet researchers from around the world. Through lectures, masterclasses and hands-on activities, you’ll exchange ideas with fellow delegates and educators. As you explore research sites across Singapore, we hope you’ll make friends along the way.</p>
 
-        <p>This year’s theme is “Inspiring Discovery, Connecting Humanity.”</p>
+        <p>This year’s theme is “Inspiring Discovery, Connecting Humanity”.</p>
 
-        <p>Discovery begins with inspiration: a lecturer who makes a concept come alive, a speaker whose story stays with you, a peer whose question changes how you see a problem. But discovery does not end with the person who makes it. Every breakthrough rests on the work of those who came before, and it only matters once it is shared, challenged, and built upon by others. In this way, inspiration leads to discovery, discovery connects people, and those connections inspire the next generation of questions.</p>
+        <p>Discovery can begin with a lecturer who brings a concept to life, a speaker whose story stays with you or a classmate whose question changes how you see a problem. Every breakthrough builds on earlier work. When others share, challenge and build on a discovery, they inspire the next generation of scientific questions.</p>
 
-        <p>Few fields show this as clearly as science, which crosses borders more easily than almost anything else we do. ISYF is the chance to see that up close.</p>
+        <p>Come with curiosity and a readiness to connect. A question you ask during a masterclass or an idea you share over lunch might inspire someone else. The most meaningful discoveries of this forum may well be the people you meet along the way.</p>
 
-        <p>So come curious, and come ready to connect. Be inspired by the speakers and scientists you meet, but also be the inspiration for someone else, whether through a question you ask, an idea you share, or a conversation over lunch. The most meaningful discoveries of this forum may well be the people you meet along the way.</p>
-
-        <p>We are so glad you are here, and we cannot wait to explore, learn, and discover alongside you.</p>
+        <p>We are so glad you are here, and we cannot wait to explore, learn and discover alongside you.</p>
 
         <p class="sign">
           With warm regards,<br />

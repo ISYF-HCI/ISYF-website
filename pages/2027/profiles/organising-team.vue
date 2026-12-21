@@ -42,7 +42,7 @@ const teams = [
   {
     id: "admin-and-operations",
     name: "Admin and Operations",
-    description: "The Admin & Operations team are dedicated individuals who work tirelessly to ensure your ISYF experience is smooth and seamless. They orchestrate and tie events together behind the scenes to bring you a truly fulfilling experience!",
+    description: "The Admin & Operations team coordinates events behind the scenes so that each day of ISYF runs smoothly.",
     width: 1317,
     height: 1200,
     pictured: [
@@ -58,7 +58,7 @@ const teams = [
   {
     id: "ceremonies",
     name: "Ceremonies",
-    description: "The Ceremonies team brings everyone together for the Opening Ceremony, Keynote Lecture and Q&A, and Closing Ceremony and Dinner. The keynote gives you a chance to hear from a leading scientist and ask questions during a student-moderated Q&A. We’ll close the forum with prize giving and dinner at HortPark.",
+    description: "The Ceremonies team brings everyone together for the Opening Ceremony, Keynote Lecture and Q&A, and Closing Ceremony and Dinner. The keynote gives you a chance to hear from a leading scientist and ask questions during a student-moderated Q&A. We’ll close the forum with prize-giving and dinner at HortPark.",
     width: 1440,
     height: 1080,
     pictured: [
@@ -89,7 +89,7 @@ const teams = [
   {
     id: "media-and-publications",
     name: "Media and Publications",
-    description: "The Media & Publications team keeps you informed through the ISYF website, Instagram and student handbook. They also design the forum merchandise and capture moments from across the three days.",
+    description: "The Media & Publications team keeps you informed through the ISYF website, Instagram and student handbook. The team also designs the forum merchandise and captures moments from across the three days.",
     width: 1150,
     height: 1200,
     pictured: [

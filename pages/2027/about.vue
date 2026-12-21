@@ -2,36 +2,31 @@
   <div>
     <Masthead :background="useBase('images/aboutbg2.webp')" :dim="0.55">
       <h1>About ISYF {{ upcoming.year }}</h1>
-      <p class="masthead-lede">About the event theme and goals!</p>
+      <p class="masthead-lede">Our theme and goals</p>
     </Masthead>
 
     <div>
       <section class="board split">
         <div class="split-head">
-          <h2>This year's theme</h2>
+          <h2>This year’s theme</h2>
           <span class="meta">{{ ordinal(upcoming.edition) }} edition · {{ upcoming.year }}</span>
         </div>
         <div>
           <p class="theme">“{{ upcoming.theme }}”</p>
           <p>
-            Scientific discovery thrives on the exchange of ideas, the
-            challenging of perspectives, and the connections forged across
-            disciplines, cultures and generations. Inspiring Discovery,
-            Connecting Humanity celebrates how science brings people together to
-            question established ideas, respond to emerging challenges, and
-            imagine new possibilities. Through conversations with distinguished
-            scientists and exchanges with peers from local schools, students will
-            explore how critical, adaptive and inventive thinking can challenge
-            assumptions, embrace new perspectives, and transform possibilities
-            into meaningful discoveries. These experiences will inspire students
-            to see science not only as a pursuit of knowledge, but also as a
-            powerful force for connecting people and addressing challenges that
-            transcend borders.
+            Scientific discovery thrives when people share ideas and challenge
+            assumptions across disciplines, cultures and generations.
+            “{{ upcoming.theme }}” celebrates how science brings people together
+            to question established ideas and tackle new problems.
           </p>
           <p>
-            They will be empowered to become the next generation of scientists
-            who bridge ideas, cultures and communities, using discovery to bring
-            humanity closer together.
+            Students will discuss research with leading scientists and peers
+            from local schools. They’ll practise thinking critically, adapting
+            to new evidence and finding inventive ways to test their ideas.
+          </p>
+          <p>
+            We hope students will see how science can bring people from
+            different communities together to solve problems that cross borders.
           </p>
         </div>
       </section>

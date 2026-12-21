@@ -53,18 +53,17 @@
       <div>
         <p>
           The International Science Youth Forum (ISYF) @ Singapore is a science
-          enrichment programme for students from all over the world. First
-          organised in {{ firstYear }} by students of Hwa Chong Institution, it is
-          hosted by the Institution's Students' Science Research Club (SSRC) and
-          sponsored by the Ministry of Education, Singapore.
+          enrichment programme for students from all over the world. Students at
+          Hwa Chong Institution first organised ISYF in {{ firstYear }}.
+          The school’s Students’ Science Research Club (SSRC) hosts the forum
+          with sponsorship from the Ministry of Education, Singapore.
         </p>
         <p>
-          Each forum brings delegates face to face with Nobel laureates and
-          eminent scientists through lectures, Masterclasses and dialogues, with
-          Nobel laureates joining in conjunction with the Global Young Scientists
-          Summit. Alongside research exchanges, poster presentations and cultural
-          activities, delegates explore Singapore and build friendships that last
-          well beyond the forum.
+          Lectures, masterclasses and dialogues give delegates the chance to
+          meet Nobel laureates and other leading scientists face-to-face.
+          Nobel laureates take part in conjunction with the Global Young Scientists
+          Summit. Delegates share their research through poster presentations,
+          explore Singapore and make friends through cultural activities.
         </p>
         <ul class="goals">
           <li v-for="goal in goals" :key="goal.title">
@@ -131,7 +130,7 @@
 
     <section class="ruled">
       <div class="section-head">
-        <h2>Organiser &amp; sponsor</h2>
+        <h2>Organiser and sponsor</h2>
       </div>
       <ul class="organisers">
         <li v-for="org in organisers" :key="org.name">
