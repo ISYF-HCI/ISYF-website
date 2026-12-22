@@ -6,18 +6,10 @@
       <div>
         <h3>Inspire Passion for Science Among Youth</h3>
         <p>
-          ISYF aims to provide students who are highly inquisitive and
-          passionate about the sciences with ample opportunities to share and
-          discuss their interests in Science, technology and scientific
-          research. They will be exposed to many fields of science which will
-          broaden their outlook and understanding of the scientific world.
-          Invited Nobel laureates and eminent scientists will inspire them
-          through stories of their own life experiences and scientific
-          discoveries. These interactions will help create greater awareness
-          among the youth about the importance of broad-based knowledge, fuel
-          their curiosity, engender relentless tenacity and a global outlook
-          when considering the pursuit of science as a meaningful and
-          fulfilling endeavour.
+          Students share their interests in science, technology and research.
+          Nobel laureates and other scientists tell the stories behind their
+          discoveries, giving students a glimpse of how curiosity and
+          persistence shape a career in science.
         </p>
       </div>
     </div>
@@ -25,27 +17,22 @@
     <div class="goal purple">
       <div>
         <h3>
-          Establish Cooperation and Friendship Amongst Young Talented Science
-          Students
+          Build Friendships Through Science
         </h3>
         <p>
-          Students will have many opportunities to interact in different
-          cross-cultural groups and forge strong bonds with each other
-          throughout the Forum. Activities are designed to promote mutual
-          cooperation, understanding and appreciation of each other’s diverse
-          cultures while sharing a common passion in science, technology and
-          research.
+          Working in groups with peers from different countries, students
+          learn about one another’s cultures and build friendships through
+          a shared interest in science.
         </p>
       </div>
     </div>
 
     <div class="goal gold">
       <div>
-        <h3>Build Capacities of Science Educators</h3>
+        <h3>Support Science Educators</h3>
         <p>
-          Through professional sharing and discussions among Science
-          educators, ISYF helps build the competencies of teachers who are
-          navigating an evolving educational landscape.
+          Teachers share classroom experiences and discuss new ways to
+          teach science as their students’ needs change.
         </p>
       </div>
     </div>

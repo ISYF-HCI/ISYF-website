@@ -2,8 +2,8 @@
   <div>
     <h1>Programme</h1>
     <p class="lede">
-      A short look at what ISYF {{ year }} has in store. The programme may
-      still change, and we will update this page as details are confirmed.
+      Here’s a preview of what ISYF {{ year }} has in store. The programme is
+      subject to change, and we’ll update this page as details are confirmed.
     </p>
 
     <section class="glance" aria-labelledby="glance-title">
@@ -16,11 +16,11 @@
           <h3>{{ day.title }}<span>{{ day.date.split(", ")[1].replace(" 2027", "") }}</span></h3>
           <ol>
             <li
-              v-for="item in day.items"
+              v-for="(item, index) in day.items"
               :key="item.time + item.name"
               class="block"
               :class="item.type"
-              :style="slotStyle(item.time)"
+              :style="slotStyle(item.time, day.items[index + 1]?.time)"
             >
               <span class="block-time">{{ item.time.split(" – ")[0] }}</span>
               <span class="block-name">{{ item.name }}</span>
@@ -127,8 +127,8 @@ h1 {
 }
 
 /* Every day shares one time scale (a row per 15 minutes from the earliest
-   start), so the same time sits at the same height in each column and a
-   block's height matches the length of its session */
+   start), so the same time sits at the same height in each column and each
+   block extends to the next start time */
 .glance-day ol {
   display: grid;
   grid-template-rows: repeat(var(--slots), 1.375rem);
@@ -261,12 +261,12 @@ const days = [
     items: [
       { time: "0800 – 0830", name: "Registration and poster collection", type: "rest", desc: "Delegates register and collect their posters." },
       { time: "0830 – 0900", name: "Opening Ceremony", type: "ceremony", desc: "Opening address by the Co-Chairpersons, followed by a briefing on the schedule and safety." },
-      { time: "0900 – 1000", name: "Icebreakers", type: "fun", desc: "Games such as Spice Potato, 50/50 and What's in the Box to meet your group." },
+      { time: "0900 – 1000", name: "Icebreakers", type: "fun", desc: "Get to know your group by playing Spice Potato, 50/50 and What’s in the Box." },
       { time: "1000 – 1030", name: "Preparation for Dialogues and Masterclasses", type: "rest" },
       { time: "1030 – 1200", name: "Dialogues and Masterclasses", type: "learn", desc: "Small-group sessions with Chen Xiaodong, Liu Bin, Wee Hwee Lin, Li Jingmei and Jason Png." },
       { time: "1200 – 1300", name: "Lunch", type: "rest" },
       { time: "1300 – 1500", name: "STEM Lecture (Physical Science)", type: "learn", desc: "A demonstration lecture on nanoparticles by Prof Sow Chorng Haur, with a Kahoot quiz." },
-      { time: "1500 – 1530", name: "Learning Journey briefing", type: "learn", desc: "A briefing for Day 2, with readings and guided questions to prepare." },
+      { time: "1500 – 1530", name: "Learning Journey briefing", type: "learn", desc: "Prepare for Day 2 with a briefing, readings and guiding questions." },
       { time: "1530 – 1800", name: "Amazing Race in HCI", type: "fun", desc: "A team race around the school, with a challenge at each station." },
     ],
   },
@@ -276,9 +276,9 @@ const days = [
     items: [
       { time: "0800 – 1000", name: "STEM Workshops", type: "learn", desc: "A murder mystery workshop in the school laboratories, using DNA fingerprinting and forensic analysis." },
       { time: "1000 – 1030", name: "Preparation for Dialogues and Masterclasses", type: "rest" },
-      { time: "1030 – 1200", name: "Dialogues and Masterclasses", type: "learn", desc: "Masterclasses with Tim Hunt and Thomas Cech. Leslie Valiant’s participation is to be confirmed." },
+      { time: "1030 – 1200", name: "Dialogues and Masterclasses", type: "learn", desc: "Masterclasses with Tim Hunt and Thomas Cech. Avi Wigderson’s participation is to be confirmed." },
       { time: "1200 – 1300", name: "Lunch", type: "rest" },
-      { time: "1300 – 1645", name: "STEM in Action: Learning Journeys", type: "learn", desc: "Visits to workshops at NUS, Singapore Zoo and Bird Paradise behind the scenes, the Hyundai Motor Group Innovation Center Singapore and the Model Factory at SIMTech." },
+      { time: "1300 – 1645", name: "STEM in Action: Learning Journeys", type: "learn", desc: "Learning Journeys include workshops at NUS, behind-the-scenes tours of Singapore Zoo and Bird Paradise, and visits to the Hyundai Motor Group Innovation Center Singapore and the Model Factory at SIMTech." },
       { time: "1700 – 1800", name: "Reflection", type: "learn", desc: "Groups reflect on their Learning Journey and prepare a short presentation." },
     ],
   },
@@ -286,13 +286,13 @@ const days = [
     title: "Day 3",
     date: "Thursday, 7 January 2027",
     items: [
-      { time: "0800 – 0930", name: "Sharing on Learning Journeys", type: "learn", desc: "Delegates from each Learning Journey present to everyone else." },
-      { time: "0930 – 1100", name: "Team Challenge", type: "fun", desc: "Teams compete in an egg drop and bridge building." },
-      { time: "1100 – 1200", name: "Lunch", type: "rest", desc: "Penpals are revealed and have lunch together." },
+      { time: "0800 – 0930", name: "Sharing on Learning Journeys", type: "learn", desc: "Each group shares what it learnt on its Learning Journey." },
+      { time: "0930 – 1100", name: "Team Challenge", type: "fun", desc: "Teams compete in egg-drop and bridge-building challenges." },
+      { time: "1100 – 1200", name: "Lunch", type: "rest", desc: "Delegates meet their pen pals over lunch." },
       { time: "1200 – 1245", name: "Change into formal clothes", type: "rest", desc: "White shirt with blazer or school uniform." },
       { time: "1300 – 1500", name: "Keynote Lecture and Q&A", type: "ceremony", desc: "Keynote lecture followed by a Q&A with student moderators. Pat Hanrahan’s participation is to be confirmed." },
       { time: "1500 – 1600", name: "Poster Exhibition", type: "learn", desc: "Delegates present their posters outside the College Auditorium." },
-      { time: "1600 – 1930", name: "Closing Ceremony and Dinner", type: "ceremony", desc: "The Inspiring Spaces Challenge, closing speeches, prize giving and a buffet dinner at HortPark." },
+      { time: "1600 – 1930", name: "Closing Ceremony and Dinner", type: "ceremony", desc: "The Inspiring Spaces Challenge, closing speeches, prize-giving and a buffet dinner at HortPark." },
     ],
   },
 ];
@@ -305,8 +305,9 @@ const dayStart = Math.min(...allTimes.map(([s]) => s));
 const dayEnd = Math.max(...allTimes.map(([, e]) => e));
 const SLOT = 15;
 const totalSlots = Math.ceil((dayEnd - dayStart) / SLOT);
-const slotStyle = (time) => {
-  const [start, end] = span(time);
+const slotStyle = (time, nextTime) => {
+  const [start, finish] = span(time);
+  const end = nextTime ? span(nextTime)[0] : finish;
   return { gridRow: `${(start - dayStart) / SLOT + 1} / ${(end - dayStart) / SLOT + 1}` };
 };
 </script>

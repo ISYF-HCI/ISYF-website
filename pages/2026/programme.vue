@@ -1,11 +1,10 @@
 <template>
   <Masthead>
-    <h1>Programmes</h1>
+    <h1>Programme</h1>
   </Masthead>
   <h1>Programme Outline</h1>
   <p>
-    Wondering what you'll be doing for 5 days? Here's a brief introduction to
-    all the wonderful activities we have planned for you!
+    Here’s what we’ve planned for the five days of ISYF 2026.
   </p>
 
   <main class="programme">
@@ -380,7 +379,7 @@ const events = [
       time: "8 AM",
     },
     {
-      name: "Team Bonding Activities and Cultural Exhibition ",
+      name: "Team Bonding Activities and Cultural Exhibition",
       time: "8:30 AM - 11 AM",
       highlight: true,
     },
@@ -393,7 +392,7 @@ const events = [
       time: "12:30 PM - 5:30 PM",
       highlight: true,
       description:
-        "From the phenomenal urban landscape to the lush nature in Singapore’s parks, adventure awaits! On the Singapore Discovery Trail, delegates will be able to explore key attractions in Singapore while completing challenges and tasks throughout their journey. The trail will also allow delegates to gain a deeper understanding of Singapore’s traditions and cultures while immersing in the wonders of this garden city.",
+        "On the Singapore Discovery Trail, delegates explore city landmarks and green spaces. Along the way, they complete challenges that introduce them to Singapore’s cultures and traditions.",
     },
     {
       name: "Dinner",
@@ -411,10 +410,10 @@ const events = [
       time: "8:30 AM",
     },
     {
-      name: "Professor Sow’s Lecture: Introduction to the Nanoworld @ National University Singapore",
+      name: "Professor Sow’s Lecture: Introduction to the Nanoworld @ National University of Singapore",
       time: "9:30 AM - 11 AM",
       highlight: true,
-      description: "Wonder what happens when you zoom in, in and in? Want to discover intriguing properties of matter at the nanoscale? Look no further! Delegates will delve into the nanoworld with the friendly and brilliant Professor Sow Chorng Haur from the National University of Singapore! Through demonstrations and interactive activities, delegates may look forward to exploring current and future applications of nanotechnology with this fun-filled lecture.",
+      description: "What happens when we look at matter on the nanoscale? Professor Sow Chorng Haur from the National University of Singapore will use demonstrations and hands-on activities to explore the properties of nanomaterials and how we might use them in the future.",
     },
     {
       name: "Lunch at NUS",
@@ -428,7 +427,7 @@ const events = [
       name: "Workshops at Science Centre Singapore",
       highlight: true,
       time: "1:30 PM - 4:30 PM",
-      description: "Ever wondered how everyday phenomena work? The Science Centre has the answers! Dive into interactive exhibitions and take part in an exclusive workshop where delegates get to perform their own experiment.",
+      description: "Explore the science behind everyday phenomena through interactive exhibits, then carry out your own experiment in a workshop at Science Centre Singapore.",
     },
     {
       name: "Return to HCI",
@@ -455,7 +454,7 @@ const events = [
       time: "9:30 AM - 11 AM",
       highlight: true,
       description:
-        "Ever wanted to interact with eminent scientists from around the world? Through our various Masterclasses,  Nobel Laureates and eminent scientists will share about their cutting-edge research, and their passion for science. After which, delegates will have the opportunity to pose questions to the scientists and learn more about the scientific world",
+        "In these masterclasses, Nobel laureates and other leading scientists will share their latest research. Delegates can ask what inspired their work and how they investigate new questions.",
     },
     {
       name: "Lunch",
@@ -491,7 +490,7 @@ const events = [
       time: "9:30 AM - 11 AM",
       highlight: true,
       description:
-        "Ever wanted to interact with eminent scientists from around the world? Through our various Masterclasses,  Nobel Laureates and renowned professors will share about their cutting-edge research, and their passion for science. After which, delegates will have the opportunity to pose questions to the scientists and learn more about careers in science.",
+        "Nobel laureates and professors will discuss their research and the paths that led them to science. Delegates can ask about their discoveries and careers in research.",
     },
     {
       name: "Lunch",
@@ -506,7 +505,7 @@ const events = [
       time: "2 PM - 3:30 PM",
       highlight: true,
       description:
-        "Hear from the insights of Nobel Laureates during the Keynote Lecture, which will also be the flagship event of ISYF 2026. After which, take a tour around the Poster Exhibition, where student delegates will share their scientific research with eminent scientists, educators, and other fellow delegates! ",
+        "Hear from Nobel laureates at the ISYF Keynote Lecture. Afterwards, visit the Poster Exhibition, where delegates will present their research to scientists, educators and fellow students.",
     },
     {
       name: "Poster Exhibition",
@@ -526,7 +525,7 @@ const events = [
       time: "8:30 AM - 10 AM",
       highlight: true,
       description:
-        "The collaborative science activity promises to tickle delegates’ thinking caps as they explore the art of geometry and principles of physics. This will culminate into a group presentation, where delegates will share their ideas with their peers. The thrill of discovery awaits! ",
+        "Delegates will work in teams to explore geometry and physics, then present their ideas to the other groups.",
     },
     {
       name: "Depart for Hotel",
@@ -537,12 +536,12 @@ const events = [
       time: "12 PM - 3 PM",
       highlight: true,
       description:
-        "During the Closing Lunch, delegates may look forward to exciting performances and activities under the grand ballroom lights. While it's sad to say goodbye, we hope that you'll bring along the lasting memories and newfound friendships made during ISYF 2026!",
+        "Enjoy performances and activities in the ballroom at the Closing Lunch. Take time to say goodbye to new friends and share your favourite memories of ISYF 2026.",
     },
     {
       name: "Final Departure",
       time: "3 PM",
-      description: "Thanks for coming for ISYF 2026!",
+      description: "Thank you for joining us at ISYF 2026!",
     },
   ],
 ];

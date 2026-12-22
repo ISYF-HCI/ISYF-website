@@ -5,7 +5,6 @@
 
     <section v-for="team in teams" :key="team.id" :aria-labelledby="team.id" class="ruled">
       <h2 :id="team.id">{{ team.name }}</h2>
-      <p class="team-description">{{ team.description }}</p>
       <figure class="team-photo">
         <img
           :src="useBase(`images/profiles/organising-team/${upcoming.year}/${team.id}.webp`)"
@@ -16,16 +15,13 @@
           decoding="async"
         />
         <figcaption>
-          <p class="caption-label">Left to right</p>
-          <ol>
-            <li v-for="person in team.pictured" :key="person">{{ person }}</li>
-          </ol>
-          <template v-if="team.notPictured.length">
-            <p class="caption-label">Not pictured</p>
-            <ul>
-              <li v-for="person in team.notPictured" :key="person">{{ person }}</li>
-            </ul>
-          </template>
+          <p>{{ team.description }}</p>
+          <p>
+            <strong>Left to right:</strong> {{ team.pictured.join(", ") }}
+          </p>
+          <p v-if="team.notPictured.length">
+            <strong>Not pictured:</strong> {{ team.notPictured.join(", ") }}
+          </p>
         </figcaption>
       </figure>
     </section>
@@ -42,7 +38,7 @@ const teams = [
   {
     id: "admin-and-operations",
     name: "Admin and Operations",
-    description: "The Admin & Operations team are dedicated individuals who work tirelessly to ensure your ISYF experience is smooth and seamless. They orchestrate and tie events together behind the scenes to bring you a truly fulfilling experience!",
+    description: "The Admin & Operations team coordinates events behind the scenes so that each day of ISYF runs smoothly.",
     width: 1317,
     height: 1200,
     pictured: [
@@ -58,7 +54,7 @@ const teams = [
   {
     id: "ceremonies",
     name: "Ceremonies",
-    description: "The Ceremonies team brings everyone together for the Opening Ceremony, Keynote Lecture and Q&A, and Closing Ceremony and Dinner. The keynote gives you a chance to hear from a leading scientist and ask questions during a student-moderated Q&A. We’ll close the forum with prize giving and dinner at HortPark.",
+    description: "The Ceremonies team brings everyone together for the Opening Ceremony, Keynote Lecture and Q&A, and Closing Ceremony and Dinner. The keynote gives you a chance to hear from a leading scientist and ask questions during a student-moderated Q&A. We’ll close the forum with prize-giving and dinner at HortPark.",
     width: 1440,
     height: 1080,
     pictured: [
@@ -89,7 +85,7 @@ const teams = [
   {
     id: "media-and-publications",
     name: "Media and Publications",
-    description: "The Media & Publications team keeps you informed through the ISYF website, Instagram and student handbook. They also design the forum merchandise and capture moments from across the three days.",
+    description: "The Media & Publications team keeps you informed through the ISYF website, Instagram and student handbook. The team also designs the forum merchandise and captures moments from across the three days.",
     width: 1150,
     height: 1200,
     pictured: [
@@ -153,14 +149,9 @@ h1 {
   margin-bottom: 2.5rem;
 }
 
-.team-description {
-  max-width: 72ch;
-  margin: 0 0 1.25rem;
-}
-
 .team-photo {
   display: grid;
-  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  grid-template-columns: minmax(0, 42fr) minmax(0, 58fr);
   align-items: start;
   gap: 2rem;
   margin: 0;
@@ -173,25 +164,23 @@ h1 {
   border-radius: 2px;
 }
 
-.caption-label {
-  margin: 0 0 0.5rem;
+figcaption strong {
   font-weight: 600;
 }
 
-.team-photo ol,
-.team-photo ul {
-  margin: 0;
-  padding-inline-start: 1.5rem;
+figcaption p:last-child {
+  margin-bottom: 0;
 }
 
-.team-photo ol + .caption-label {
-  margin-top: 1.25rem;
-}
-
-@media (max-width: 680px) {
+@media (max-width: 800px) {
   .team-photo {
     grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
+  }
+
+  .team-photo img {
+    width: 70%;
+    justify-self: center;
   }
 }
 </style>

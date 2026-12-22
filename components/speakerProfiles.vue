@@ -7,7 +7,15 @@
 
     <ul class="speakers">
       <li v-for="person in group.people" :key="person.name">
-        <img :src="useBase(`images/profiles/speakers/${person.image}`)" :alt="person.name" loading="lazy" />
+        <img
+          v-if="person.image"
+          class="portrait"
+          :src="useBase(`images/profiles/speakers/${person.image}`)"
+          :style="{ objectPosition: person.imagePosition }"
+          :alt="person.name"
+          loading="lazy"
+        />
+        <span v-else class="portrait placeholder" aria-hidden="true">{{ person.initials }}</span>
         <div>
           <h3>{{ person.name }}</h3>
           <p v-for="affiliation in person.affiliations" :key="affiliation" class="affiliation">{{ affiliation }}</p>
@@ -52,7 +60,7 @@
   border-bottom: 1px solid var(--rule);
 }
 
-.speakers img {
+.portrait {
   display: block;
   width: 100%;
   aspect-ratio: 4 / 5;
@@ -60,6 +68,14 @@
   object-position: top;
   border-radius: 2px;
   background-color: var(--plaster-deep);
+}
+
+.placeholder {
+  display: grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  color: var(--crimson-deep);
 }
 
 .speakers h3 {

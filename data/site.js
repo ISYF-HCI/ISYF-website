@@ -22,7 +22,7 @@ export const organisers = [
   {
     name: "Hwa Chong Institution",
     role: "Host and organiser",
-    text: "ISYF is hosted and organised by Hwa Chong Institution's Students' Science Research Club (SSRC), whose students have run the forum since the first edition in 2009.",
+    text: "ISYF is hosted and organised by Hwa Chong Institution’s Students’ Science Research Club (SSRC), whose students have run the forum since the first edition in 2009.",
     href: "https://www.hci.edu.sg",
     image: "hc_logo.png",
   },
