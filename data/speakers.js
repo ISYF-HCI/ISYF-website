@@ -83,7 +83,12 @@ export const speakers = [
         name: "Professor Avi Wigderson",
         initials: "AW",
         honour: "ACM A.M. Turing Award (2023) and Abel Prize (2021)",
-        bio: ["Participation to be confirmed."],
+        bio: [
+          "Avi Wigderson is the Herbert H. Maass Professor in the School of Mathematics at the Institute for Advanced Study (IAS). He earned his B.Sc. in Computer Science from the Technion in 1980, followed by a Ph.D. in Computer Science from Princeton University in 1983. After completing postdoctoral positions at UC Berkeley, IBM Research, and the Mathematical Sciences Research Institute (MSRI), he joined the Computer Science Department at the Hebrew University in 1986. In 1999, Wigderson became a faculty member at IAS, where he also founded the Computer Science and Discrete Mathematics program.",
+          "His research spans a wide range of areas, including computational complexity theory, algorithms and optimization, randomness and cryptography, parallel and distributed computation, combinatorics, and graph theory, as well as connections between theoretical computer science, mathematics, and other scientific fields.",
+          "Wigderson's influential work has earned him numerous honors, including the 2021 Abel Prize (shared with László Lovász) and the 2023 ACM A.M. Turing Award, recognizing both his foundational contributions to the theory of computation and his decades of intellectual leadership in the field.",
+          "Participation to be confirmed.",
+        ],
       },
       {
         name: "Thomas R. Cech, Ph.D.",

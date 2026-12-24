@@ -21,25 +21,27 @@ export const contact = {
 export const organisers = [
   {
     name: "Hwa Chong Institution",
-    role: "Host and organiser",
+    role: "Organised by",
     text: "ISYF is hosted and organised by Hwa Chong Institution’s Students’ Science Research Club (SSRC), whose students have run the forum since the first edition in 2009.",
     href: "https://www.hci.edu.sg",
     image: "hc_logo.png",
   },
   {
     name: "Ministry of Education, Singapore",
-    role: "Sponsor",
+    role: "Sponsored by",
     text: "The Ministry of Education (MOE) sponsors ISYF and supports the forum each year.",
     href: "https://www.moe.gov.sg",
     image: "moe_logo.png",
   },
 ];
 
-// Partners and supporters, shown smaller beneath the organisers.
-// `scale` evens out logos whose image files carry more or less empty space.
+export const acknowledgements = [
+  { role: "In conjunction with", name: "Global Young Scientists Summit", href: "https://gyss.nrf.gov.sg", image: "gyss_logo.png" },
+  { role: "Supported by", name: "National Research Foundation", href: "https://www.nrf.gov.sg", image: "nrf_logo.png", scale: 2.1 },
+];
+
+// Scale compensates for empty space within each logo file.
 export const partners = [
-  { name: "National Research Foundation", href: "https://www.nrf.gov.sg", image: "nrf_logo.png", scale: 2.1 },
-  { name: "Global Young Scientists Summit", href: "https://gyss.nrf.gov.sg", image: "gyss_logo.png" },
   { name: "NTU Institute of Advanced Studies", href: "https://www.ntu.edu.sg/ias", image: "ntuias_logo.png", scale: 1.15 },
   { name: "National University of Singapore", href: "https://nus.edu.sg", image: "nus_logo.png" },
   { name: "Singapore University of Technology and Design", href: "https://sutd.edu.sg", image: "sutd_logo.png" },
