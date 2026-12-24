@@ -81,7 +81,7 @@ export const speakers = [
       },
       {
         name: "Professor Avi Wigderson",
-        initials: "AW",
+        image: "avi-wigderson.jpg",
         honour: "ACM A.M. Turing Award (2023) and Abel Prize (2021)",
         bio: [
           "Avi Wigderson is the Herbert H. Maass Professor in the School of Mathematics at the Institute for Advanced Study (IAS). He earned his B.Sc. in Computer Science from the Technion in 1980, followed by a Ph.D. in Computer Science from Princeton University in 1983. After completing postdoctoral positions at UC Berkeley, IBM Research, and the Mathematical Sciences Research Institute (MSRI), he joined the Computer Science Department at the Hebrew University in 1986. In 1999, Wigderson became a faculty member at IAS, where he also founded the Computer Science and Discrete Mathematics program.",
