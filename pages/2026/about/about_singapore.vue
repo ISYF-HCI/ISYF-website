@@ -168,19 +168,19 @@ const carouselImages = [
   {
     src: useBase('images/art-science-museum.webp'),
     caption: "Singapore ArtScience Museum",
-    description: "A space for art, science, and human spirit, with 33 galleries showcasing a multidisciplinary space celebrating cosmology, couture, environmental justice, and other cutting edge innovation.",
+    description: "A space for art, science, and human spirit, with 33 galleries showcasing a multidisciplinary space celebrating cosmology, couture, environmental justice, and other cutting-edge innovation.",
     alt: "The ArtScience Museum, Singapore"
   },
   {
     src: useBase('images/clarke-quay.webp'),
     caption: "Clarke Quay",
-    description: "A vibrant riverside district filled with colorful shophouses, lively nightlife, and waterfront dining. Popular for bars, clubs, and scenic evening strolls.",
+    description: "A vibrant riverside district filled with colourful shophouses, lively nightlife, and waterfront dining. Popular for bars, clubs, and scenic evening strolls.",
     alt: "Clarke Quay"
   },
   {
     src: useBase('images/little-india.webp'),
     caption: "Little India",
-    description: "A sensory-rich neighborhood bursting with colorful shops, fragrant spice stalls, and vibrant Hindu temples showcasing Indian heritage.",
+    description: "A sensory-rich neighbourhood bursting with colourful shops, fragrant spice stalls, and vibrant Hindu temples showcasing Indian heritage.",
     alt: "Little India"
   },
 

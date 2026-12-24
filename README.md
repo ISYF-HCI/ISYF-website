@@ -31,11 +31,19 @@ to reuse/recycle as much of this as possible.
   and an "Archive" bar on top. Old root URLs (e.g. `/programme`) redirect to
   their 2027 equivalents, see `legacyRedirects` in `data/site.js`.
 
+- `/2025`, `/2024`, `/2023` and `/2021` are archived sites rebuilt from the
+  `isyfmnp` repositories. They share the pages in `components/archive/`, and
+  their text lives in `data/archive/<year>.js`. Images are WebP files in
+  `public/images/archive/<year>/`. Each gallery photo has a 480px thumbnail
+  (`-s.webp`) and a 1600px copy that loads when someone opens it. ISYF 2022
+  has no archived site because its source has not been found.
+
 Content shared across pages lives in `data/`:
 
 - `data/editions.js`: every edition's year, number and theme, the
   co-chairpersons of its Student Organising Committee (`chairs`), plus the
   upcoming edition.
+- `data/archive/`: text and photo lists of the archived sites up to 2025.
 - `data/scientists.js`: laureates and scientists, with the years they were
   invited.
 - `data/site.js`: menus, socials, archived sites and redirects, plus the home
@@ -48,8 +56,9 @@ When ISYF 2027 is over and 2028 begins:
 
 1. Add 2027 to `editions` in `data/editions.js` (with `archive: "2027"`) and
    bump `upcoming` to 2028.
-2. Add the 2027 menu to `archives` in `data/site.js`, and point the
-   "Archive" menu and `upcomingSections` at the new archive.
+2. Add the 2027 menu to `archives` in `data/site.js`, and point
+   `upcomingSections` at the new archive. The "Archive" menu lists every
+   edition that has `archive` set.
 3. Add the year to returning guests and the new guests in
    `data/scientists.js`.
 4. Create `pages/2028/index.vue` that renders `components/comingSoon.vue`

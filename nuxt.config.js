@@ -1,4 +1,6 @@
+import { fileURLToPath } from "node:url";
 import { upcoming } from "./data/editions.js";
+import { sharedArchivePages } from "./data/archive/index.js";
 import { legacyRedirects, upcomingSections } from "./data/site.js";
 
 const description =
@@ -42,6 +44,21 @@ export default defineNuxtConfig({
         ...Object.keys(legacyRedirects),
         ...upcomingSections.map((s) => `/${upcoming.year}/${s.slug}`),
       ],
+    },
+  },
+
+  // Archived sites from 2025 and earlier share one set of pages. Each year in
+  // data/archive/index.js gets its own URLs, e.g. /2025/programme.
+  hooks: {
+    "pages:extend"(pages) {
+      for (const { year, path, component } of sharedArchivePages) {
+        pages.push({
+          name: `archive${path.replaceAll("/", "-")}`,
+          path,
+          file: fileURLToPath(new URL(`./components/archive/${component}.vue`, import.meta.url)),
+          meta: { archiveYear: year },
+        });
+      }
     },
   },
 

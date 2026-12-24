@@ -1,6 +1,7 @@
 // Site-wide navigation, socials and redirects.
 // Paths are relative to the site base (see composables/useBase.js).
-import { upcoming } from "./editions.js";
+import { editions, ordinal, upcoming } from "./editions.js";
+import { sharedArchiveYears } from "./archive/index.js";
 
 export const socials = {
   instagram: { url: "https://www.instagram.com/isyf2027/", handle: "@isyf2027" },
@@ -128,12 +129,46 @@ export const mainMenu = [
   },
   {
     label: "Archive",
-    children: [{ label: "ISYF 2026", href: "2026", icon: "inventory_2" }],
+    children: editions
+      .filter((edition) => edition.archive)
+      .map(({ year }) => ({ label: `ISYF ${year}`, href: `${year}`, icon: "inventory_2" }))
+      .reverse(),
   },
 ];
 
+// Menu of an archived site shown by the shared pages in components/archive/,
+// with its content in data/archive/<year>.js.
+function sharedArchive(year) {
+  const { edition, dates, online } = editions.find((e) => e.year === year);
+  return {
+    title: `ISYF ${year}`,
+    summary: `${ordinal(edition)} edition · ${dates}${online ? " (online)" : ""}`,
+    highlights: [
+      { label: "Website", href: `${year}` },
+      { label: "Programme", href: `${year}/programme` },
+      { label: "Speakers", href: `${year}/profiles/speakers` },
+      { label: "Photos", href: `${year}/photos` },
+    ],
+    menu: [
+      { label: "Home", href: `${year}` },
+      { label: "Programme", href: `${year}/programme` },
+      {
+        label: "Profiles",
+        children: [
+          { label: "Speakers", href: `${year}/profiles/speakers`, icon: "person" },
+          { label: "Schools", href: `${year}/profiles/schools`, icon: "school" },
+          { label: "Organising Team", href: `${year}/profiles/organising-team`, icon: "group" },
+        ],
+      },
+      { label: "Photos", href: `${year}/photos` },
+      { label: "FAQ", href: `${year}/faq` },
+    ],
+  };
+}
+
 // Archived edition websites, keyed by year. Each keeps its original menu.
 export const archives = {
+  ...Object.fromEntries(sharedArchiveYears.map((year) => [year, sharedArchive(year)])),
   2026: {
     title: "ISYF 2026",
     summary: "18th edition · 5–9 January 2026",

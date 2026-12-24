@@ -12,7 +12,7 @@
         </button>
         <div class="loading_icon" id="loading_icon"></div>
         <img id="picture" :style="{ height: photoHeight + 'px', width: photoWidth + 'px' }"
-          :src="useBase(photos[currentDay - 1][currentPhotoId].replace('.webp', '.jpg').replace('small', 'big'))" @click.stop=""
+          :src="useBase(photos[currentDay - 1][currentPhotoId])" @click.stop=""
           @load="onImageLoad()" />
         <button class="controls picture-forwards" @click.stop="adjustPhotoIndex(1)"
           :class="{ enabled: getPhotoOffsetAvailable(1) }">
@@ -37,7 +37,6 @@
             <img :src="useBase(link)" />
           </div>
           <div class="slider-empty" v-else>
-            <img :src="useBase('event_images/shrug.webp')">
             <span>Sorry, nothing available yet!</span>
           </div>
         </div>
@@ -170,13 +169,8 @@
   margin-block: 3rem;
 }
 
-.slider-empty img {
-  max-width: 16rem;
-}
-
 .slider-empty span {
   display: block;
-  margin-top: 2rem;
   text-align: center;
 }
 
