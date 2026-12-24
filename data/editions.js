@@ -85,7 +85,7 @@ export const editions = [
     year: 2021,
     edition: 13,
     dates: "19–22 January 2021",
-    archive: "2021",
+    // archive: "2021", // Hidden until a teacher approves; /2021 still works
     theme: "Post-Pandemic Science: Navigating Uncharted Waters",
     online: true,
     note: "Held online during the COVID-19 pandemic.",
@@ -103,7 +103,7 @@ export const editions = [
     year: 2023,
     edition: 15,
     dates: "15–19 January 2023",
-    archive: "2023",
+    // archive: "2023", // Hidden until a teacher approves; /2023 still works
     theme: "Reconnecting, Reimagining: Looking Ahead to a Better World",
     note: "The forum returned in person, welcoming over 100 delegates to Singapore.",
     chairs: ["Lee Huan Yu", "Tan Keng How"],
@@ -112,7 +112,7 @@ export const editions = [
     year: 2024,
     edition: 16,
     dates: "8–12 January 2024",
-    archive: "2024",
+    // archive: "2024", // Hidden until a teacher approves; /2024 still works
     theme: "Science and Technology for Humanity: Building a Sustainable Future",
     chairs: ["Ling Jun Quan", "Nguyen Chi Mai"],
   },
@@ -120,7 +120,7 @@ export const editions = [
     year: 2025,
     edition: 17,
     dates: "6–10 January 2025",
-    archive: "2025",
+    // archive: "2025", // Hidden until a teacher approves; /2025 still works
     theme: "Innovation Unified: Towards a Better Future",
     chairs: ["Jacinda Kung Jiexin", "Seah Yuheng"],
   },

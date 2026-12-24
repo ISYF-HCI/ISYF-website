@@ -37,6 +37,9 @@ to reuse/recycle as much of this as possible.
   `public/images/archive/<year>/`. Each gallery photo has a 480px thumbnail
   (`-s.webp`) and a 1600px copy that loads when someone opens it. ISYF 2022
   has no archived site because its source has not been found.
+  These four are hidden until a teacher approves them: they open only by
+  typing the URL. To list one in the Archive menu, history page and search,
+  uncomment its `archive` line in `data/editions.js`.
 
 Content shared across pages lives in `data/`:
 

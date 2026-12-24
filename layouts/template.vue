@@ -36,13 +36,22 @@
 import ButtonScroll from "../components/button/scroll.vue";
 import ArchiveBar from "../components/nav/archiveBar.vue";
 import { useArchive } from "~/composables/useArchive";
+import { editions } from "~/data/editions";
 import { ref, onMounted } from "vue";
 
 import { gsap } from "gsap";
 import ScrollTrigger from "gsap/ScrollTrigger";
 
 const archive = useArchive();
-useHead(() => (archive.value ? { title: `${archive.value.title} (Archive)` } : {}));
+useHead(() => {
+  if (!archive.value) return {};
+  // Archived sites the main site doesn't link to yet stay out of search engines
+  const listed = editions.some((e) => e.year === archive.value.year && e.archive);
+  return {
+    title: `${archive.value.title} (Archive)`,
+    meta: listed ? [] : [{ name: "robots", content: "noindex" }],
+  };
+});
 
 const height = ref(0);
 onMounted(() => {
