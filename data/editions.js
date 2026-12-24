@@ -86,7 +86,7 @@ export const editions = [
     edition: 13,
     dates: "19–22 January 2021",
     archive: "2021",
-    theme: "Overcoming Adversity, Redefining Normalcy",
+    theme: "Post-Pandemic Science: Navigating Uncharted Waters",
     online: true,
     note: "Held online during the COVID-19 pandemic.",
     chairs: ["Tan Jia Shuen Maegan", "Teng Jia Jun Zen"],
