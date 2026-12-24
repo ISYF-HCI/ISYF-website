@@ -29,11 +29,11 @@
         <h2>ORGANISER AND SPONSOR</h2>
         <div class="organizers">
           <figure>
-            <img :src="useBase('images/logos/hc_logo.png')" alt="Hwa Chong Institution" />
+            <img :src="useBase('images/logos/hc_logo.webp')" alt="Hwa Chong Institution" />
             <figcaption>Organiser</figcaption>
           </figure>
           <figure>
-            <img :src="useBase('images/logos/moe_logo.png')" alt="Ministry of Education" />
+            <img :src="useBase('images/logos/moe_logo.webp')" alt="Ministry of Education" />
             <figcaption>Sponsor</figcaption>
           </figure>
         </div>
@@ -66,26 +66,26 @@
             <!-- Main site: ISYF email plus the student organisers' address -->
             <div v-if="!archive" class="contact">
               <span class="material-icons-outlined">mail</span>
-              <a :href="`mailto:${contact.email}`" target="_blank"
+              <a :aria-label="`Email ${contact.email}`" :href="`mailto:${contact.email}`" target="_blank"
                 ><span class="full-social">{{ contact.email }}</span></a
               >
             </div>
             <div class="contact">
               <span class="material-icons-outlined">mail</span>
-              <a :href="`mailto:${socials.email}`" target="_blank"
+              <a :aria-label="`Email ${socials.email}`" :href="`mailto:${socials.email}`" target="_blank"
                 ><span class="full-social">{{ socials.email }}<template v-if="!archive"> (student organisers)</template></span></a
               >
             </div>
             <!-- Archived sites keep the phone and fax they launched with -->
             <div v-if="archive" class="contact">
               <span class="material-icons-outlined">call</span>
-              <a href="tel:+6564683955" target="_blank"
+              <a aria-label="Call +65 6468 3955" href="tel:+6564683955" target="_blank"
                 ><span class="full-social">+65 6468 3955</span></a
               >
             </div>
             <div v-if="archive" class="contact">
               <span class="material-icons-outlined">fax</span>
-              <a href="fax:+6567695857" target="_blank"
+              <a aria-label="Fax +65 6769 5857" href="fax:+6567695857" target="_blank"
                 ><span class="full-social">+65 6769 5857</span></a
               >
             </div>

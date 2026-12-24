@@ -86,20 +86,20 @@ import { useBase } from "~/composables/useBase";
 
 const rows = [
   [
-    { name: "Hwa Chong Institution", href: "https://www.hci.edu.sg", image: "hc_logo.png" },
-    { name: "Ministry of Education", href: "https://www.moe.gov.sg", image: "moe_logo.png" },
-    { name: "National Research Foundation", href: "https://www.nrf.gov.sg", image: "nrf_logo.png", style: "scale: 1.15" },
-    { name: "Global Young Scientists Summit", href: "https://gyss.nrf.gov.sg", image: "gyss_logo.png" },
+    { name: "Hwa Chong Institution", href: "https://www.hci.edu.sg", image: "hc_logo.webp" },
+    { name: "Ministry of Education", href: "https://www.moe.gov.sg", image: "moe_logo.webp" },
+    { name: "National Research Foundation", href: "https://www.nrf.gov.sg", image: "nrf_logo.webp", style: "scale: 1.15" },
+    { name: "Global Young Scientists Summit", href: "https://gyss.nrf.gov.sg", image: "gyss_logo.webp" },
   ],
   [
-    { name: "NTU", href: "https://www.ntu.edu.sg/ias", image: "ntuias_logo.png" },
-    { name: "NUS", href: "https://nus.edu.sg", image: "nus_logo.png" },
-    { name: "SUTD", href: "https://sutd.edu.sg", image: "sutd_logo.png" },
-    { name: "SIT", href: "https://www.singaporetech.edu.sg/", image: "sit_logo.png" },
+    { name: "NTU", href: "https://www.ntu.edu.sg/ias", image: "ntuias_logo.webp" },
+    { name: "NUS", href: "https://nus.edu.sg", image: "nus_logo.webp" },
+    { name: "SUTD", href: "https://sutd.edu.sg", image: "sutd_logo.webp" },
+    { name: "SIT", href: "https://www.singaporetech.edu.sg/", image: "sit_logo.webp" },
   ],
   [
-    { name: "ASTAR Research", href: "https://a-star.edu.sg", image: "astar_logo.png" },
-    { name: "Science Centre Singapore", href: "https://www.science.edu.sg", image: "scs_logo.png" },
+    { name: "ASTAR Research", href: "https://a-star.edu.sg", image: "astar_logo.webp" },
+    { name: "Science Centre Singapore", href: "https://www.science.edu.sg", image: "scs_logo.webp" },
   ],
 ];
 </script>

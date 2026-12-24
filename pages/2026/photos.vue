@@ -6,15 +6,15 @@
 
     <main>
       <div class="picture-viewer-wrapper" :class="{ shown: viewerShown }" @click="viewerShown = false">
-        <button class="controls picture-back" @click.stop="adjustPhotoIndex(-1)"
+        <button aria-label="Previous photo" class="controls picture-back" @click.stop="adjustPhotoIndex(-1)"
           :class="{ enabled: getPhotoOffsetAvailable(-1) }">
           <span class="material-icons-outlined"> chevron_left </span>
         </button>
         <div class="loading_icon" id="loading_icon"></div>
-        <img id="picture" :style="{ height: photoHeight + 'px', width: photoWidth + 'px' }"
+        <img id="picture" :alt="`ISYF 2026, Day ${currentDay - 1}, photo ${currentPhotoId + 1}`" :style="{ height: photoHeight + 'px', width: photoWidth + 'px' }"
           :src="viewerShown ? useBase(photos[currentDay - 1][currentPhotoId].replace('/small/', '/big/')) : undefined" @click.stop=""
           @load="onImageLoad()" />
-        <button class="controls picture-forwards" @click.stop="adjustPhotoIndex(1)"
+        <button aria-label="Next photo" class="controls picture-forwards" @click.stop="adjustPhotoIndex(1)"
           :class="{ enabled: getPhotoOffsetAvailable(1) }">
           <span class="material-icons-outlined"> chevron_right </span>
         </button>
@@ -34,7 +34,7 @@
         <div class="slider" :class="{ loading: sliderLoading }">
           <div class="slide" v-for="(link, photoId) in displayedPhotos" @click="showImage(photoId)"
             v-if="photos[currentDay - 1].length > 0">
-            <img :src="useBase(link)" loading="lazy" />
+            <img :src="useBase(link)" :alt="`ISYF 2026, Day ${currentDay - 1}, photo ${photoId + 1}`" loading="lazy" />
           </div>
           <div class="slider-empty" v-else>
             <span>Sorry, nothing available yet!</span>
