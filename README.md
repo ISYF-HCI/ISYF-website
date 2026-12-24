@@ -30,6 +30,8 @@ to reuse/recycle as much of this as possible.
 - `/2026` is the archived ISYF 2026 website, kept as it was with its own menu
   and an "Archive" bar on top. Old root URLs (e.g. `/programme`) redirect to
   their 2027 equivalents, see `legacyRedirects` in `data/site.js`.
+  Its gallery uses 480px thumbnails in `public/event_images/small/` and 1600px
+  copies with the same names in `public/event_images/big/`.
 
 - `/2025`, `/2024`, `/2023` and `/2021` are archived sites rebuilt from the
   `isyfmnp` repositories. They share the pages in `components/archive/`, and
