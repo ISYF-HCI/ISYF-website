@@ -130,21 +130,34 @@
 
     <section class="ruled">
       <div class="section-head">
-        <h2>Organiser and sponsor</h2>
+        <h2>Organisers and partners</h2>
       </div>
       <ul class="organisers">
         <li v-for="org in organisers" :key="org.name">
+          <h3 class="partners-title">{{ org.role }}</h3>
           <a class="org-logo" :href="org.href" target="_blank" rel="noopener">
             <img :src="useBase(`images/logos/${org.image}`)" :alt="org.name" />
           </a>
           <div>
-            <h3>{{ org.name }}</h3>
-            <span class="meta">{{ org.role }}</span>
+            <h4>{{ org.name }}</h4>
             <p>{{ org.text }}</p>
           </div>
         </li>
       </ul>
-      <h3 class="partners-title">With the support of</h3>
+      <ul class="acknowledgements">
+        <li v-for="org in acknowledgements" :key="org.name">
+          <h3 class="partners-title">{{ org.role }}</h3>
+          <a class="org-logo" :href="org.href" target="_blank" rel="noopener">
+            <img
+              :src="useBase(`images/logos/${org.image}`)"
+              :alt="org.name"
+              :style="{ scale: org.scale }"
+              loading="lazy"
+            />
+          </a>
+        </li>
+      </ul>
+      <h3 class="partners-title">Supporting partners</h3>
       <ul class="partners" :style="{ '--cols': Math.ceil(partners.length / 2) }">
         <li v-for="partner in partners" :key="partner.name">
           <a :href="partner.href" target="_blank" rel="noopener" :title="partner.name">
@@ -732,7 +745,8 @@
 }
 
 /* ========== ORGANISERS ========== */
-.organisers {
+.organisers,
+.acknowledgements {
   list-style: none;
   padding: 0;
   margin: 0;
@@ -745,7 +759,7 @@
   margin: 0;
   display: grid;
   grid-template-columns: 15rem minmax(0, 1fr);
-  gap: 1.5rem;
+  column-gap: 1.5rem;
   align-items: start;
 }
 
@@ -765,7 +779,7 @@
   object-fit: contain;
 }
 
-.organisers h3 {
+.organisers h4 {
   margin: 0;
   font-family: var(--font);
   font-weight: 600;
@@ -773,8 +787,20 @@
   letter-spacing: 0;
 }
 
-.organisers .meta {
-  margin-top: 0.25rem;
+.acknowledgements {
+  margin-top: 2rem;
+}
+
+.acknowledgements li {
+  margin: 0;
+}
+
+.acknowledgements .org-logo {
+  overflow: hidden;
+}
+
+.acknowledgements img {
+  max-width: 45%;
 }
 
 .organisers p {
@@ -785,13 +811,16 @@
 }
 
 .partners-title {
-  margin: 3rem 0 1rem;
-  font-family: var(--font-serif);
-  font-size: 15px;
-  font-variant: small-caps;
-  text-transform: lowercase;
-  letter-spacing: 0.06em;
+  grid-column: 1 / -1;
+  margin: 0 0 0.75rem;
+  font-family: var(--font);
+  font-size: 16px;
+  font-weight: 600;
   --fg: var(--ink-mute);
+}
+
+.acknowledgements + .partners-title {
+  margin-top: 2rem;
 }
 
 .partners {
@@ -909,6 +938,7 @@ import {
   goals,
   homePhotos,
   organisers,
+  acknowledgements,
   partners,
   contact,
   socials,
