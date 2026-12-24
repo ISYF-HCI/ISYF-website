@@ -33,4 +33,3 @@ yarn-error.log*
 # document generation script, local version
 generate.js
 .DS_Store
-public/event_images/big/
