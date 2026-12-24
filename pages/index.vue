@@ -6,11 +6,15 @@
       <ArrowIcon />
     </a>
     <header class="hero">
-      <img
-        class="hero-photo"
-        :src="useBase('images/clocktower-3.webp')"
-        alt="The clocktower building of Hwa Chong Institution, Singapore"
-      />
+      <picture>
+        <source media="(max-width: 600px)" :srcset="useBase('images/clocktower-3-phone.webp')" />
+        <img
+          class="hero-photo"
+          fetchpriority="high"
+          :src="useBase('images/clocktower-3.webp')"
+          alt="The clocktower building of Hwa Chong Institution, Singapore"
+        />
+      </picture>
       <div class="hero-shade" aria-hidden="true"></div>
       <div class="hero-text">
         <img class="hero-logo" :src="useBase('icon_light.webp')" alt="ISYF logo" />
@@ -221,6 +225,10 @@
   align-items: center;
   border-bottom: 1px solid var(--ink);
   overflow: hidden;
+}
+
+.hero picture {
+  display: contents;
 }
 
 .hero-photo {
