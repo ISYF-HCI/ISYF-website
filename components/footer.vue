@@ -14,7 +14,7 @@
             <p>Made with ♡ by Fu Cai Gui, Tang Xuyuan and Nguyen Thien Minh Tuan</p>
             <p>Updated and maintained by Ernest Chan Ern Yi and Sophie Tung Xuan Ying</p>
           </template>
-          <p v-else>Made with ♡ by Fu Cai Gui</p>
+          <p v-else>Made with ♡ by <a class="credit-link" href="https://fucaigui.com/" target="_blank" rel="noopener">Fu Cai Gui</a></p>
           <p>Special thanks to Studio Ardent for photos & video</p>
 
           <p style="font-style: italic">
@@ -143,8 +143,13 @@ h2 {
   color: var(--fg);
   text-decoration: none;
 }
-a:hover {
+a:not(.credit-link):hover {
   text-decoration: underline;
+}
+.credits .credit-link {
+  color: inherit;
+  font: inherit;
+  text-decoration: none;
 }
 
 section {
