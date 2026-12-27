@@ -25,7 +25,19 @@
         </div>
       </section>
 
-      <section>
+      <!-- Main site: role above each logo, logos on equal tiles -->
+      <section v-if="!archive" class="organizers roles">
+        <div>
+          <h2>Organiser</h2>
+          <img :src="useBase('images/logos/hc_logo.webp')" alt="Hwa Chong Institution" />
+        </div>
+        <div>
+          <h2>Sponsor</h2>
+          <img :src="useBase('images/logos/moe_logo.webp')" alt="Ministry of Education" />
+        </div>
+      </section>
+
+      <section v-else>
         <h2>ORGANISER AND SPONSOR</h2>
         <div class="organizers">
           <figure>
@@ -220,6 +232,18 @@ p {
   width: 100%;
   background-color: white;
   border-radius: 8px;
+}
+.roles > div {
+  width: min(calc(100% - 1rem), 12rem);
+}
+.roles h2 {
+  margin-block: 0 0.75rem;
+}
+.roles img {
+  box-sizing: border-box;
+  aspect-ratio: 3 / 2;
+  padding: 0.75rem;
+  object-fit: contain;
 }
 .organizers figcaption {
   margin-top: 0.5rem;

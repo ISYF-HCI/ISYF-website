@@ -3,7 +3,6 @@
     <h1>Profiles</h1>
     <p class="lede">
       Meet the Nobel laureates and eminent scientists joining ISYF {{ year }}.
-      More profiles will be added here as they are confirmed.
     </p>
 
     <SpeakerProfiles :groups="speakers" />

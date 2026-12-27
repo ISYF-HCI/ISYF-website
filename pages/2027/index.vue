@@ -2,16 +2,19 @@
   <div>
     <Masthead :background="useBase('images/night-clocktower.webp')" :dim="0.55">
       <h1>ISYF {{ upcoming.year }}</h1>
-      <p v-if="upcoming.theme" class="masthead-theme">“{{ upcoming.theme }}”</p>
+      <p class="masthead-theme">
+        <template v-for="(line, i) in themeLines" :key="line"><br v-if="i" />{{ line + " " }}</template>
+      </p>
       <p class="masthead-lede">
-        The {{ ordinal(upcoming.edition) }} International Science Youth Forum,
-        {{ dates }} at Hwa Chong Institution.
+        {{ ordinal(upcoming.edition) }} International Science Youth Forum<br />
+        {{ dates }}<br />
+        Hwa Chong Institution
       </p>
     </Masthead>
 
     <div>
       <section class="ruled letter" aria-labelledby="letter-title">
-        <h2 id="letter-title">A message from our Co-Chairpersons</h2>
+        <h2 id="letter-title">A Message from Our Co-Chairpersons</h2>
 
         <img
           class="cochairs-photo"
@@ -19,19 +22,19 @@
           alt="Hong Debo and Fu Cai Gui"
         />
 
-        <p class="sign">Dear Student Delegates and Educators,</p>
+        <p class="sign">Dear Student Delegates,</p>
 
-        <p>Welcome to the 19th International Science Youth Forum (ISYF) @ Hwa Chong Institution, from 5 to 7 January 2027!</p>
+        <p>A very warm welcome to the 19th International Science Youth Forum (ISYF) @ Hwa Chong Institution, taking place from 5 to 7 January 2027!</p>
 
-        <p>Over three days, young scientists from across Singapore will meet researchers from around the world. Through lectures, masterclasses and hands-on activities, you’ll exchange ideas with fellow delegates and educators. As you explore research sites across Singapore, we hope you’ll make friends along the way.</p>
+        <p>Over three days, young budding scientists from across Singapore will have the opportunity to engage with eminent researchers from around the world. Through lectures, masterclasses, hands-on activities and learning journeys, we hope you will exchange ideas, broaden your perspectives and forge meaningful friendships with fellow delegates.</p>
 
-        <p>This year’s theme is “Inspiring Discovery, Connecting Humanity”.</p>
+        <p>This year’s theme is <strong>“Inspiring Discovery, Connecting Humanity”.</strong></p>
 
-        <p>Discovery can begin with a lecturer who brings a concept to life, a speaker whose story stays with you or a classmate whose question changes how you see a problem. Every breakthrough builds on earlier work. When others share, challenge and build on a discovery, they inspire the next generation of scientific questions.</p>
+        <p>Discovery can begin with a lecturer who brings a concept to life, a scientist whose story stays with you, or a fellow delegate whose question changes the way you see a problem. Every scientific breakthrough builds upon the work of others. When we share ideas, challenge assumptions and build upon existing discoveries, we pave the way for new questions and possibilities.</p>
 
-        <p>Come with curiosity and a readiness to connect. A question you ask during a masterclass or an idea you share over lunch might inspire someone else. The most meaningful discoveries of this forum may well be the people you meet along the way.</p>
+        <p>We encourage you to approach this forum with curiosity, an open mind and a willingness to connect. A question you ask during a masterclass or an idea you share over lunch might spark inspiration in someone else. Beyond scientific discoveries, the most meaningful experiences of this forum may well come from the connections you make along the way.</p>
 
-        <p>We are so glad you are here, and we cannot wait to explore, learn and discover alongside you.</p>
+        <p>We are delighted to have you with us and look forward to exploring, learning and discovering alongside you.</p>
 
         <p class="sign">
           With warm regards,<br />
@@ -42,7 +45,7 @@
       </section>
 
       <section class="ruled" aria-labelledby="todo-title">
-        <h2 id="todo-title">What will you get to do?</h2>
+        <h2 id="todo-title">What Awaits You at ISYF {{ upcoming.year }}?</h2>
         <ul class="highlights">
           <li v-for="item in highlights" :key="item.title">
             <span class="meta">{{ item.day }}</span>
@@ -106,10 +109,9 @@
 }
 
 .masthead-lede {
-  max-width: 34ch;
   margin: 0 auto;
   font-family: var(--font-serif);
-  font-size: clamp(19px, 2vw, 24px);
+  font-size: clamp(17px, 2vw, 24px);
   line-height: 1.45;
   --fg: var(--plaster);
 }
@@ -119,6 +121,11 @@
   content: "";
   display: block;
   clear: both;
+}
+
+/* The letter runs the full width beside and below the photo */
+.letter p {
+  max-width: none;
 }
 
 .cochairs-photo {
@@ -158,10 +165,15 @@
 
 .highlights h3 {
   margin: 0.25rem 0 0.5rem;
+  font-family: var(--font);
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 1.35;
+  letter-spacing: 0;
 }
 
 .highlights p {
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1.55;
   --fg: var(--ink-soft);
 }
@@ -227,23 +239,25 @@ definePageMeta({
 
 useHead({ title: `ISYF ${upcoming.year}` });
 
-const dates = "5-7 January 2027";
+const dates = "5 to 7 January 2027";
+// "Inspiring Discovery," / "Connecting Humanity"
+const themeLines = upcoming.theme.split(/(?<=,) /);
 
 const highlights = [
   {
     day: "Days 1 and 2",
     title: "Dialogues and Masterclasses",
-    text: "Small-group sessions with local scientists and masterclasses with Nobel laureates.",
+    text: "Engage in thought-provoking dialogues with local scientists and gain fresh perspectives through exclusive masterclasses with Nobel laureates and eminent scientists.",
   },
   {
     day: "Day 2",
     title: "STEM Workshop and Learning Journeys",
-    text: "Solve a murder mystery with DNA fingerprinting, then go behind the scenes at research facilities around Singapore.",
+    text: "Put your scientific skills to the test by solving a murder mystery through DNA fingerprinting, and explore cutting-edge research at leading research facilities across Singapore.",
   },
   {
     day: "Day 3",
     title: "Keynote Lecture and Poster Exhibition",
-    text: "Attend the keynote lecture, then present your research to scientists, educators and fellow delegates. The keynote speaker is to be confirmed.",
+    text: "Be inspired by our distinguished keynote speaker. Showcase your research, exchange scientific ideas and engage in meaningful discussions with scientists, educators and fellow delegates during poster exhibition.",
   },
 ];
 </script>

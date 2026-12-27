@@ -23,7 +23,7 @@ export const organisers = [
   {
     name: "Hwa Chong Institution",
     role: "Organised by",
-    text: "ISYF is hosted and organised by Hwa Chong Institution’s Students’ Science Research Club (SSRC), whose students have run the forum since the first edition in 2009.",
+    text: "ISYF is hosted and organised by Hwa Chong Institution’s Students’ Science Research Club (SSRC). Since its inception in 2009, the forum has remained a student-led initiative, reflecting the students’ passion for science, leadership and commitment to fostering scientific exchange.",
     href: "https://www.hci.edu.sg",
     image: "hc_logo.webp",
   },
@@ -86,24 +86,21 @@ export const upcomingSections = [
   { slug: "faq", label: "FAQ", icon: "help_outline", archived: "2026/faq", live: true },
 ];
 
-// The forum's three goals. `text` is the abridged version for the home page;
-// `full` is the complete text shown on the upcoming edition's About page
-// (the archived 2026 About page keeps its own copy in components/goals.vue).
+// The forum's three goals, shown on the home page and the upcoming edition's
+// About page (the archived 2026 About page keeps its own copy in
+// components/goals.vue).
 export const goals = [
   {
-    title: "Inspire Passion for Science Among Youth",
-    text: "Invited Nobel laureates and eminent scientists will inspire them through stories of their own life experiences and scientific discoveries.",
-    full: "ISYF aims to provide students who are highly inquisitive and passionate about the sciences with ample opportunities to share and discuss their interests in Science, technology and scientific research. They will be exposed to many fields of science which will broaden their outlook and understanding of the scientific world. Invited Nobel laureates and eminent scientists will inspire them through stories of their own life experiences and scientific discoveries. These interactions will help create greater awareness among the youth about the importance of broad-based knowledge, fuel their curiosity, engender relentless tenacity and a global outlook when considering the pursuit of science as a meaningful and fulfilling endeavour.",
+    title: "Inspire a Passion for Science Among Youth",
+    text: "Through personal encounters with Nobel laureates and eminent scientists, students are inspired by their journeys of scientific discovery, igniting curiosity and nurturing a lifelong passion for science.",
   },
   {
-    title: "Establish Cooperation and Friendship Amongst Young Talented Science Students",
-    text: "Students will have many opportunities to interact in different cross-cultural groups and forge strong bonds with each other throughout the Forum.",
-    full: "Students will have many opportunities to interact in different cross-cultural groups and forge strong bonds with each other throughout the Forum. Activities are designed to promote mutual cooperation, understanding and appreciation of each other’s diverse cultures while sharing a common passion in science, technology and research.",
+    title: "Foster Collaboration and Friendship Among Young Talented Students",
+    text: "Through meaningful interactions across cultures and disciplines, students exchange ideas, broaden their perspectives and forge lasting friendships with like-minded peers from around the world.",
   },
   {
-    title: "Build Capacities of Science Educators",
-    text: "Through professional sharing and discussions among Science educators, ISYF helps build the competencies of teachers who are navigating an evolving educational landscape.",
-    full: "Through professional sharing and discussions among Science educators, ISYF helps build the competencies of teachers who are navigating an evolving educational landscape.",
+    title: "Empower Science Educators",
+    text: "Through professional dialogue, knowledge exchange and the sharing of best practices, ISYF empowers science educators to strengthen their competencies and navigate an evolving educational landscape.",
   },
 ];
 

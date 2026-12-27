@@ -3,21 +3,6 @@
 // ISYF 2026 Invited Speakers page.
 export const speakers = [
   {
-    id: "keynote",
-    title: "Keynote",
-    note: "Day 3",
-    people: [
-      {
-        name: "Professor Pat Hanrahan",
-        image: "pat-hanrahan.webp",
-        honour: "ACM A.M. Turing Award, 2019",
-        bio: [
-          "To be confirmed",
-        ],
-      },
-    ],
-  },
-  {
     id: "dialogues",
     title: "Dialogues and Masterclasses",
     note: "Day 1",
@@ -87,7 +72,6 @@ export const speakers = [
           "Avi Wigderson is the Herbert H. Maass Professor in the School of Mathematics at the Institute for Advanced Study (IAS). He earned his B.Sc. in Computer Science from the Technion in 1980, followed by a Ph.D. in Computer Science from Princeton University in 1983. After completing postdoctoral positions at UC Berkeley, IBM Research, and the Mathematical Sciences Research Institute (MSRI), he joined the Computer Science Department at the Hebrew University in 1986. In 1999, Wigderson became a faculty member at IAS, where he also founded the Computer Science and Discrete Mathematics programme.",
           "His research spans a wide range of areas, including computational complexity theory, algorithms and optimisation, randomness and cryptography, parallel and distributed computation, combinatorics, and graph theory, as well as connections between theoretical computer science, mathematics, and other scientific fields.",
           "Wigderson's influential work has earned him numerous honours, including the 2021 Abel Prize (shared with László Lovász) and the 2023 ACM A.M. Turing Award, recognising both his foundational contributions to the theory of computation and his decades of intellectual leadership in the field.",
-          "Participation to be confirmed.",
         ],
       },
       {
