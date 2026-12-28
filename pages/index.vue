@@ -156,7 +156,7 @@
           </a>
           <div>
             <h4>{{ org.name }}</h4>
-            <p>{{ org.text }}</p>
+            <p v-if="org.text">{{ org.text }}</p>
           </div>
         </li>
       </ul>

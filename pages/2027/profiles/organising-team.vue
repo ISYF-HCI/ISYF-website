@@ -54,7 +54,7 @@ const teams = [
   {
     id: "ceremonies",
     name: "Ceremonies",
-    description: "The Ceremonies team brings everyone together for the Opening Ceremony, Keynote Lecture and Q&A, and Closing Ceremony and Dinner. The keynote gives you a chance to hear from a leading scientist and ask questions during a student-moderated Q&A. We’ll close the forum with prize-giving and dinner at HortPark.",
+    description: "The Ceremonies team brings everyone together for the Opening Ceremony, Keynote Lecture and Q&A, and Closing Ceremony and Dinner.",
     width: 1440,
     height: 1080,
     pictured: [
