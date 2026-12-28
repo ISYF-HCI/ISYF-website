@@ -17,11 +17,12 @@
           <p v-else>Made with ♡ by <a class="credit-link" href="https://fucaigui.com/" target="_blank" rel="noopener">Fu Cai Gui</a></p>
           <p>Special thanks to Studio Ardent for photos & video</p>
 
-          <p style="font-style: italic">
+          <p v-if="archive" style="font-style: italic">
             Any advice and information found on the pages are solely for the
             event and educational purposes only. Information related to the
             speakers are displayed with their consent.
           </p>
+          <p v-else style="font-style: italic">This website is solely for educational purposes.</p>
         </div>
       </section>
 
