@@ -43,7 +43,7 @@ export const scientists = [
   { name: "Professor Michael Levitt", category: "nobel", honour: "Nobel Prize in Chemistry, 2013", years: [2019] },
   { name: "Sir Konstantin Novoselov", category: "nobel", honour: "Nobel Prize in Physics, 2010", years: [2020, 2021] },
   { name: "Sir David MacMillan", category: "nobel", honour: "Nobel Prize in Chemistry, 2021", years: [2023] },
-  { name: "Professor Duncan Haldane", category: "nobel", honour: "Nobel Prize in Physics, 2016", years: [2024, 2025] },
+  { name: "Professor Duncan Haldane", category: "nobel", honour: "Nobel Prize in Physics, 2016", years: [2024] },
   { name: "Professor Takaaki Kajita", category: "nobel", honour: "Nobel Prize in Physics, 2015", years: [2024, 2025] },
   { name: "Professor Brian Schmidt", category: "nobel", honour: "Nobel Prize in Physics, 2011", years: [2026] },
 
