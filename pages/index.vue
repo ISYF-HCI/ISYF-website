@@ -135,7 +135,7 @@
               <li v-for="laureate in group.people" :key="laureate.name">
                 <a :href="useBase(`laureates#${scientistId(laureate.name)}`)">
                   <span class="roll-name">{{ laureate.name }}</span>
-                  <span class="roll-field">{{ field(laureate.honour) }}</span>
+                  <span class="roll-field">{{ laureate.honour }}</span>
                 </a>
               </li>
             </ul>
@@ -1028,6 +1028,4 @@ const stats = [
 // screen readers
 const reelPhotos = [...homePhotos.photos, ...homePhotos.photos];
 
-// "Nobel Prize in Physics, 2003" -> "Physics, 2003"
-const field = (honour) => honour.replace("Nobel Prize in ", "");
 </script>
