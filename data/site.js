@@ -30,7 +30,6 @@ export const organisers = [
   {
     name: "Ministry of Education, Singapore",
     role: "Sponsored by",
-    text: "The Ministry of Education (MOE) sponsors ISYF and supports the forum each year.",
     href: "https://www.moe.gov.sg",
     image: "moe_logo.webp",
   },

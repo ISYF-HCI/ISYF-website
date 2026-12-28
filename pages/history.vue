@@ -5,8 +5,7 @@
       From the first forum in {{ firstYear }} to the
       {{ ordinal(upcoming.edition) }} edition in {{ upcoming.year }}, every ISYF
       has gathered young scientists around a theme, and around the Nobel
-      laureates and eminent scientists who came to share their journeys. Here is how the story
-      has unfolded.
+      laureates and eminent scientists who came to share their journeys.
     </p>
 
     <nav class="year-jump" aria-label="Jump to year">

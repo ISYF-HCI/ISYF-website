@@ -4,8 +4,7 @@
     <p class="lede">
       Across {{ editions.length }} editions, ISYF has invited {{ count("nobel") }} Nobel
       laureates, {{ count("fields") }} Fields medallists and many other
-      distinguished scientists to share their journeys with delegates. Here is
-      everyone who has joined us, edition by edition.
+      distinguished scientists to share their journeys with delegates.
     </p>
 
     <div class="filters">
