@@ -42,6 +42,10 @@
   margin: 0;
 }
 
+.split-head .meta {
+  white-space: nowrap;
+}
+
 /* ========== SPEAKERS ========== */
 .speakers {
   list-style: none;
@@ -99,13 +103,19 @@
 }
 
 .speakers p {
+  max-width: none;
   --fg: var(--ink-soft);
 }
 
 @media screen and (max-width: 560px) {
+  /* The portrait sits above the text, so the lines stay wide enough to read */
   .speakers li {
-    grid-template-columns: 7rem minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1fr);
     gap: 1rem;
+  }
+
+  .portrait {
+    width: 9rem;
   }
 }
 </style>

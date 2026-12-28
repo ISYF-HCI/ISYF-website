@@ -25,7 +25,9 @@
   --crimson-deep: #b0101a;
   --gilt: #e6c878;
 
-  --font: "Lexend", "Helvetica Neue", Arial, sans-serif;
+  /* One family throughout, as in the ISYF 2027 masthead: Libre Caslon Text
+     for reading and controls, Libre Caslon Display for large headings */
+  --font: "Libre Caslon Text", Georgia, serif;
   --font-display: "Libre Caslon Display", "Libre Caslon Text", Georgia, serif;
   --font-serif: "Libre Caslon Text", Georgia, serif;
 
@@ -52,7 +54,7 @@
   background-color: var(--plaster);
   color: var(--ink);
   font-family: var(--font);
-  font-weight: 350;
+  font-weight: 400;
 }
 
 /* The page ground shows above #page where a layout's top margin collapses */
@@ -114,6 +116,18 @@ html:has(#page.heritage) {
   margin: 0 0 1.25rem;
 }
 
+/* Paragraphs sit flush on both sides; hyphenation keeps the gaps even */
+.heritage main p {
+  text-align: justify;
+  hyphens: auto;
+  hyphenate-limit-chars: 7 3 3;
+}
+
+#page.heritage .masthead p {
+  text-align: center;
+  hyphens: none;
+}
+
 .heritage a {
   color: inherit;
   text-decoration-color: var(--crimson);
@@ -154,7 +168,8 @@ html:has(#page.heritage) {
   align-items: center;
   gap: 0.625rem;
   min-height: 48px;
-  padding: 0 1.375rem;
+  box-sizing: border-box;
+  padding: 0.5rem 1.375rem;
   border-radius: 2px;
   background-color: var(--crimson);
   --fg: var(--plaster);

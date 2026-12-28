@@ -42,12 +42,12 @@ typography:
     lineHeight: 1.35
     letterSpacing: "0.08em"
   lede:
-    fontFamily: "Lexend, Helvetica Neue, Arial, sans-serif"
+    fontFamily: "Libre Caslon Text, Georgia, serif"
     fontSize: "19px"
     fontWeight: 350
     lineHeight: 1.6
   body:
-    fontFamily: "Lexend, Helvetica Neue, Arial, sans-serif"
+    fontFamily: "Libre Caslon Text, Georgia, serif"
     fontSize: "16px"
     fontWeight: 350
     lineHeight: 1.65
@@ -124,7 +124,7 @@ Density is editorial and calm. Plaster carries most of every page (roughly 60%),
 - Cool plaster ground, charcoal-ink text, Hwa Chong red as the single accent (about 60 / 30 / 10)
 - No red fields and no double frames; gilt survives only as a hover colour in the dark nav
 - Hairline rules (1px ink and stone, 2px red for a featured section) instead of cards and shadows
-- Libre Caslon Display for headings and years; Libre Caslon Text for themes, names and small-caps labels; Lexend for running text
+- Libre Caslon Display for headings and years; Libre Caslon Text for everything else, running text and controls included
 - 2px corners everywhere; no pills
 - Data-driven lists that grow with each edition
 
@@ -159,9 +159,9 @@ A restrained plaster-and-ink ground with one bright Hwa Chong red used only as a
 
 **Display Font:** Libre Caslon Display (with Libre Caslon Text, Georgia)
 **Serif Text Font:** Libre Caslon Text (with Georgia), regular and italic
-**Body Font:** Lexend (with Helvetica Neue, Arial), weight 350 at rest, 500 for actions
+**Body Font:** Libre Caslon Text (with Georgia), 400 at rest, 700 for emphasis
 
-**Character:** A high-contrast engraved Caslon for headings and numerals, set against a soft, open Lexend for reading. The serif carries the record (years, themes, names); the sans carries explanation.
+**Character:** One Caslon family throughout, as in the ISYF 2027 masthead, at the teacher's request. The Display cut sets large headings and numerals; the Text cut sets reading, controls, names and labels.
 
 ### Hierarchy
 - **Display** (400, clamp(44px, 6vw, 76px), 1.02): page h1. The home hero title is the biggest text on the site, in Libre Caslon Text 700 (clamp(52px, 6.6vw, 128px), 1.02, -0.02em), running across the photo from a 46vw split as on the original site, with a ruled "Since 2009 | Hwa Chong Institution (SG)" box beneath it and the 2027 masthead larger still (clamp(64px, 11vw, 150px)).
@@ -170,16 +170,16 @@ A restrained plaster-and-ink ground with one bright Hwa Chong red used only as a
 - **Record numerals** (Caslon Display, 26-44px, lining numerals, Hwa Chong Red): edition years in the themes list, the timeline and the board. Smaller 18px year links use Deep Red.
 - **Serif text** (Libre Caslon Text 17-26px): edition themes, quoted in curly quotes on history.
 - **Engraved name** (Libre Caslon Text 14px, uppercase, 0.08em, Lacquer Ink): laureate names on the home honour board only, with the prize line beneath in italic Muted Ink.
-- **Lede** (Lexend 350, 19px, 1.6, Soft Ink): the opening paragraph of a page (17px on mobile).
-- **Body** (Lexend 350, 16px, 1.65, max 68ch).
+- **Lede** (Caslon Text 400, 19px, 1.6, Soft Ink): the opening paragraph of a page (17px on mobile).
+- **Body** (Caslon Text 400, 16px, 1.65, max 68ch).
 - **Label** (Libre Caslon Text 15px, small caps via lowercase + `font-variant: small-caps`, 0.06em, Muted Ink): edition numbers and meta lines placed beside or after the thing they describe. Footer group labels use the same treatment in plaster (weight 600, 0.08em).
 
 ### Named Rules
-**The Engraved Names Rule.** Uppercase tracked serif is reserved for names on the home honour board (and the nav's tracked Lexend items). Do not set headings or running text in caps.
+**The Engraved Names Rule.** Uppercase tracked serif is reserved for names on the home honour board (and the nav's tracked items). Do not set headings or running text in caps.
 
-**The Small Heading Rule.** Headings under about 20px that sit above Lexend text (the three goals, organiser names) are Lexend 600, not Caslon. A thin Caslon heading directly over Lexend body reads as a font clash; bold Lexend keeps the block in one voice. Caslon stays for page and section headings, numerals, themes and names.
+**The Small Heading Rule.** Headings under about 20px (the three goals, organiser names, session names) are Libre Caslon Text 700. Headings in a row of three share a row, so the text beneath them starts level.
 
-**The Serif Holds the Record Rule.** Years, themes and names are set in Caslon; explanatory prose is Lexend. Do not swap them.
+**The Flush Text Rule.** Paragraphs in the main pages are justified on both sides, with hyphenation, and fill their column. Mastheads are centred. Never leave a paragraph beside an empty half page: put a photo there.
 
 ## Layout
 
@@ -209,23 +209,23 @@ Nearly square. Every corner that exists is 2px: plaque, select, current-year chi
 ## Components
 
 ### Buttons
-- **Plaque (primary):** a Hwa Chong Red plaque, 2px corners, 48px tall, 0 1.375rem padding, Lexend 500 in plaster, followed by the arrow. Hover deepens to Deep Red over 200ms (cubic-bezier(0.16, 1, 0.3, 1)) and nudges the arrow 4px right. One per view.
-- **Text link (secondary):** Deep Red Lexend 500 with a 1px underline and the arrow, 44px tall. Plain links in running text stay ink with a red underline and turn Deep Red on hover.
+- **Plaque (primary):** a Hwa Chong Red plaque, 2px corners, 48px tall, 0 1.375rem padding, Caslon Text in plaster, followed by the arrow. Hover deepens to Deep Red over 200ms (cubic-bezier(0.16, 1, 0.3, 1)) and nudges the arrow 4px right. One per view.
+- **Text link (secondary):** Deep Red Caslon Text with a 1px underline and the arrow, 44px tall. Plain links in running text stay ink with a red underline and turn Deep Red on hover.
 - **Arrow:** a single drawn 20x20 SVG stroke (1.5px, square caps) at 1.125em, inheriting text colour. It is the only action glyph.
 
 ### Chips
 - **Year links (laureates):** Caslon Display 18px numerals in Deep Red, no box. The year matching the active filter becomes a filled 2px-corner chip: Hwa Chong Red with plaster text.
 
 ### Inputs / Fields
-- **Select:** plaster ground, 1px ink border, 2px corners, 40px tall, Lexend 15px, drawn chevron.
+- **Select:** plaster ground, 1px ink border, 2px corners, 40px tall, Caslon Text 15px, drawn chevron.
 - **Filter buttons:** bare text in a ruled, sticky bar (ink rule above, stone rule below). Hover and selected text is Deep Red; selected adds weight 500 and a 2px Hwa Chong Red underline; counts follow in small Muted Ink (Deep Red when selected).
 - **Focus:** 2px Hwa Chong Red outline, 3px offset, everywhere.
 
 ### Navigation
-Plaster bar with a 1px ink underline; Caslon Display wordmark at 26px; Lexend 500 items at 14px, 0.08em tracking. Over photography it becomes translucent ink (rgba(31,26,25,0.35)) with 12px blur and plaster items whose hover is gilt. On plaster, hover and open items turn Deep Red. The mobile menu is an Archive Slate panel (#21282c) whose active and hovered links turn gilt.
+Plaster bar with a 1px ink underline; Caslon Display wordmark at 26px; Caslon Text items at 14px, 0.08em tracking. Over photography it becomes translucent ink (rgba(31,26,25,0.35)) with 12px blur and plaster items whose hover is gilt. On plaster, hover and open items turn Deep Red. The mobile menu is an Archive Slate panel (#21282c) whose active and hovered links turn gilt.
 
 ### Honour Board (signature)
-A section on the plaster ground, inside the content column, opened by a 2px Hwa Chong Red rule. Home keeps it short: a heading and intro, a red plaque linking to the full laureates page, and a collapsed "Show Nobel laureates by the year they first joined" toggle (+/− square, ruled top and bottom) that opens the roll in place. In the roll, Nobel laureates are grouped under the year they first joined, flowed through columns with stone column rules: Hwa Chong Red Caslon Display year numerals (28px), charcoal engraved-caps names that turn Deep Red on hover, prize lines in italic Muted Ink. The laureates page does not repeat the board: its Nobel group is an ordinary ledger on plaster like every other group.
+A section on the plaster ground, inside the content column, opened by a 2px Hwa Chong Red rule. Home keeps it short: a heading and intro, a red plaque linking to the full laureates page, and a collapsed "Show laureates and eminent scientists by the year they first joined" toggle (+/− square, ruled top and bottom) that opens the roll in place. In the roll, all 78 people are grouped under the year they first joined, flowed through columns with stone column rules: Hwa Chong Red Caslon Display year numerals (28px), charcoal engraved-caps names that turn Deep Red on hover, prize lines in italic Muted Ink. The laureates page does not repeat the board: its Nobel group is an ordinary ledger on plaster like every other group.
 
 ### Announcement Banner
 The first thing on the home page: a full-width Archive Slate bar (#21282c) linking to the upcoming edition, with a small Hwa Chong Red "Coming soon" tag, plaster text and an arrow that nudges on hover. On phones it drops the long edition name.
@@ -240,7 +240,7 @@ A full-bleed strip of event photos (from `homePhotos` in `data/site.js`, about 4
 A search field in the nav on the ISYF-wide pages only (archived sites keep their own nav). Ink-outlined 2px field with a search icon that widens on focus; results drop down in a plaster panel with an ink border and soft shadow, keyboard navigable. It searches pages, editions, themes, co-chairpersons and every Nobel laureate and scientist, all built from `data/`.
 
 ### Ledger Rows
-The default list: rows ruled by Hairline Stone under an ink top rule, a numeral or name column in Caslon, content in serif text or Lexend, an optional small-caps meta line. Used for themes, laureates (sentence-case 18px Caslon names, Soft Ink honour, Deep Red year links; Red Wash on the targeted row), coming-soon sections and the "while you wait" links (ink-ruled columns whose title turns Deep Red and whose arrow nudges on hover).
+The default list: rows ruled by Hairline Stone under an ink top rule, a numeral or name column in Caslon, content in Caslon Text, an optional small-caps meta line. Used for themes, laureates (sentence-case 18px Caslon names, Soft Ink honour, Deep Red year links; Red Wash on the targeted row), coming-soon sections and the "while you wait" links (ink-ruled columns whose title turns Deep Red and whose arrow nudges on hover).
 
 ### Notice
 A featured message (the /2027 page's "not published yet" note): a 2px Hwa Chong Red top rule over a Red Wash ground, 1.5rem 1.75rem padding, a 26px heading and Deep Red links. No frame.
@@ -264,7 +264,8 @@ Archive Slate field (#21282c), the same dark grey as the archived sites; plaster
 ### Don't:
 - **Don't** use red fields or double gold frames: no red sections, pages, panels or footers, and no gilt borders or offset-outline frames. Large saturated red tires the eye and reads as a warning; red stops meaning anything as an accent once it fills a field; and red with gold frames reads dated.
 - **Don't** put gilt on page content; it is only a nav hover colour on dark grounds.
-- **Don't** use "laureates" on its own: always "Nobel laureates", and name Fields medallists and eminent scientists alongside when the count includes them.
+- **Do** write "Laureates & eminent scientists" where the list covers Nobel laureates, Fields medallists, Turing Award winners and other scientists together. Write "Nobel laureates" only for Nobel laureates.
+- **Don't** publish uncertain details ("to be confirmed"). Leave the item out until it is settled.
 - **Don't** use pills, badges, chip clouds, side-stripe cards or shadowed cards. One exception, kept at the teacher's request: the home page's four stat boxes (1px ink border, 2px corners, bold red Caslon numerals), built from `data/` except the confirmed 120+ figure.
 - **Don't** place a small-caps label above a heading as a kicker; meta lines sit beside or after what they describe.
 - **Don't** use icon glyphs or emoji as decoration; the drawn arrow and the social marks are the only icons.

@@ -38,7 +38,7 @@
         <ol class="goals">
           <li v-for="goal in goals" :key="goal.title">
             <h3>{{ goal.title }}</h3>
-            <p>{{ goal.full }}</p>
+            <p>{{ goal.text }}</p>
           </li>
         </ol>
       </section>
@@ -75,6 +75,7 @@
 
 /* The theme, set in the serif that holds the record */
 .theme {
+  text-align: left;
   font-family: var(--font-serif);
   font-size: clamp(22px, 2.4vw, 28px);
   line-height: 1.3;

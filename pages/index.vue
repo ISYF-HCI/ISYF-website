@@ -1,7 +1,7 @@
 <template>
   <div class="home">
     <a class="announce" :href="useBase(`${upcoming.year}`)">
-      <span class="announce-tag">5-7 Jan {{ upcoming.year }}</span>
+      <span class="announce-tag">5 to 7 Jan {{ upcoming.year }}</span>
       <span>ISYF {{ upcoming.year }}<span class="announce-long">, the {{ ordinal(upcoming.edition) }} International Science Youth Forum</span></span>
       <ArrowIcon />
     </a>
@@ -54,28 +54,38 @@
 
     <section class="ruled about">
       <h2>What is ISYF?</h2>
-      <div>
-        <p>
-          The International Science Youth Forum (ISYF) @ Singapore is a science
-          enrichment programme for students from all over the world. Students at
-          Hwa Chong Institution first organised ISYF in {{ firstYear }}.
-          The school’s Students’ Science Research Club (SSRC) hosts the forum
-          with sponsorship from the Ministry of Education, Singapore.
-        </p>
-        <p>
-          Lectures, masterclasses and dialogues give delegates the chance to
-          meet Nobel laureates and other leading scientists face-to-face.
-          Nobel laureates take part in conjunction with the Global Young Scientists
-          Summit. Delegates share their research through poster presentations,
-          explore Singapore and make friends through cultural activities.
-        </p>
-        <ul class="goals">
-          <li v-for="goal in goals" :key="goal.title">
-            <h3>{{ goal.title }}</h3>
-            <p>{{ goal.text }}</p>
-          </li>
-        </ul>
+      <div class="about-intro">
+        <div>
+          <p>
+            The International Science Youth Forum (ISYF) @ Singapore is a science
+            enrichment programme that brings together young science enthusiasts
+            from around the world. First organised in {{ firstYear }} by students
+            of Hwa Chong Institution, the forum is hosted by the school’s
+            Students’ Science Research Club (SSRC), with sponsorship from the
+            Ministry of Education, Singapore.
+          </p>
+          <p>
+            Through lectures, masterclasses and dialogues, delegates have the
+            unique opportunity to engage directly with Nobel laureates and other
+            eminent scientists engaged by the Global Young Scientists Summit
+            (GYSS). Delegates also exchange scientific ideas through research
+            poster presentations, explore Singapore’s rich cultural heritage and
+            forge meaningful friendships through cultural and social activities.
+          </p>
+        </div>
+        <img
+          class="about-photo"
+          :src="useBase('images/home/isyf-2026-09.webp')"
+          alt="Two student moderators in dialogue with a Nobel laureate at ISYF 2026"
+          loading="lazy"
+        />
       </div>
+      <ul class="goals">
+        <li v-for="goal in goals" :key="goal.title">
+          <h3>{{ goal.title }}</h3>
+          <p>{{ goal.text }}</p>
+        </li>
+      </ul>
     </section>
 
     <section class="photos" aria-labelledby="photos-title">
@@ -101,12 +111,14 @@
 
     <section class="board">
       <div class="board-head">
-        <h2>Nobel laureates &amp; eminent scientists</h2>
+        <h2>Laureates &amp; eminent scientists</h2>
         <p>
           From physics to physiology, ISYF has invited
           {{ nobelLaureates.length }} Nobel laureates,
-          {{ countOf("fields") }} Fields medallists and many other eminent
-          scientists to share their journeys with delegates.
+          {{ countOf("fields") }} Fields medallists, {{ turingCount }} Turing
+          Award winners and many other eminent scientists, including
+          researchers from NUS, NTU and A*STAR, to share their journeys with
+          delegates.
         </p>
       </div>
       <div class="board-actions">
@@ -115,7 +127,7 @@
         </a>
       </div>
       <details class="roll-toggle">
-        <summary>Show Nobel laureates by the year they first joined</summary>
+        <summary>Show laureates and eminent scientists by the year they first joined</summary>
         <ol class="roll">
           <li v-for="group in laureatesByFirstYear" :key="group.year" class="roll-year">
             <span class="roll-numeral">{{ group.year }}</span>
@@ -451,42 +463,85 @@
   }
 }
 
-/* Heading above the text so the section uses the full width */
-.about > div > p {
-  max-width: 68ch;
+/* Text beside a photo, both the same height, then the goals below */
+.about-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 1.5rem 3rem;
+}
+
+.about-intro p {
+  max-width: none;
+}
+
+.about-intro p:last-child {
+  margin-bottom: 0;
+}
+
+.about-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 16rem;
+  object-fit: cover;
+  border-radius: 2px;
+}
+
+@media screen and (max-width: 760px) {
+  .about-intro {
+    grid-template-columns: 1fr;
+  }
 }
 
 /* ========== GOALS ========== */
+/* The three headings share a row, so every description starts level */
 .goals {
   list-style: none;
   padding: 0;
   margin: 2.5rem 0 0;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
-  gap: 2rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-rows: auto auto;
+  gap: 0 2.5rem;
 }
 
 .goals li {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
   margin: 0;
   padding-top: 1rem;
-  border-top: 1px solid var(--rule);
+  border-top: 1px solid var(--ink);
 }
 
 .goals h3 {
-  /* Small headings sit in the body face, bold, so they don't clash with
-     the Lexend text beneath them */
+  margin: 0 0 0.5rem;
   font-family: var(--font);
-  font-weight: 600;
-  font-size: 17px;
+  font-weight: 700;
+  font-size: 18px;
   line-height: 1.35;
   letter-spacing: 0;
+  text-wrap: wrap;
 }
 
 .goals p {
   margin: 0;
-  font-size: 15px;
+  max-width: none;
+  font-size: 16px;
   line-height: 1.55;
   --fg: var(--ink-soft);
+}
+
+@media screen and (max-width: 760px) {
+  .goals {
+    grid-template-columns: 1fr;
+    grid-template-rows: none;
+    row-gap: 2rem;
+  }
+
+  .goals li {
+    display: block;
+  }
 }
 
 /* ========== HONOUR BOARD ========== */
@@ -520,7 +575,7 @@
   margin-top: 2rem;
 }
 
-/* "Show Nobel laureates by year" opens the full roll in place */
+/* "Show laureates and eminent scientists by year" opens the full roll in place */
 .roll-toggle {
   margin-top: 1.5rem;
   border-top: 1px solid var(--rule);
@@ -545,6 +600,7 @@
   content: "+";
   display: inline-grid;
   place-items: center;
+  flex-shrink: 0;
   width: 1.5rem;
   height: 1.5rem;
   border: 1px solid var(--ink);
@@ -763,12 +819,9 @@
   gap: 2rem 3rem;
 }
 
+/* Role, logo, then text, stacked so both logo tiles match */
 .organisers li {
   margin: 0;
-  display: grid;
-  grid-template-columns: 15rem minmax(0, 1fr);
-  column-gap: 1.5rem;
-  align-items: start;
 }
 
 .org-logo {
@@ -788,7 +841,7 @@
 }
 
 .organisers h4 {
-  margin: 0;
+  margin: 1rem 0 0;
   font-family: var(--font);
   font-weight: 600;
   font-size: 18px;
@@ -813,7 +866,8 @@
 
 .organisers p {
   margin: 0.5rem 0 0;
-  font-size: 15px;
+  max-width: none;
+  font-size: 16px;
   line-height: 1.55;
   --fg: var(--ink-soft);
 }
@@ -872,10 +926,6 @@
 }
 
 @media screen and (max-width: 560px) {
-  .organisers li {
-    grid-template-columns: 9.5rem minmax(0, 1fr);
-  }
-
   .org-logo {
     height: 6.5rem;
   }
@@ -952,14 +1002,15 @@ import {
   socials,
 } from "~/data/site";
 
-const nobelLaureates = scientists
-  .filter((s) => s.category === "nobel")
-  .sort((a, b) => a.years[0] - b.years[0]);
+const nobelLaureates = scientists.filter((s) => s.category === "nobel");
+const turingCount = scientists.filter((s) => s.honour.includes("Turing Award")).length;
 const countOf = (category) => scientists.filter((s) => s.category === category).length;
 
-// Nobel laureates grouped under the year they first joined ISYF
+// Everyone invited, grouped under the year they first joined ISYF. The list in
+// data/scientists.js runs Nobel laureates, Fields medallists, other major
+// prizes, then eminent scientists, and each year keeps that order.
 const laureatesByFirstYear = Object.values(
-  nobelLaureates.reduce((groups, person) => {
+  scientists.reduce((groups, person) => {
     const year = person.years[0];
     (groups[year] ??= { year, people: [] }).people.push(person);
     return groups;

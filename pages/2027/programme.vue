@@ -2,8 +2,8 @@
   <div>
     <h1>Programme</h1>
     <p class="lede">
-      Here’s a preview of what ISYF {{ year }} has in store. The programme is
-      subject to change, and we’ll update this page as details are confirmed.
+      Here’s what ISYF {{ year }} has in store, from 5 to 7 January
+      {{ year }} at Hwa Chong Institution.
     </p>
 
     <section class="glance" aria-labelledby="glance-title">
@@ -11,18 +11,17 @@
       <ul class="legend" aria-hidden="true">
         <li v-for="(label, type) in kinds" :key="type"><span class="swatch" :class="type"></span>{{ label }}</li>
       </ul>
-      <div class="glance-days" :style="{ '--slots': totalSlots }">
+      <div class="glance-days">
         <div v-for="day in days" :key="day.title" class="glance-day">
           <h3>{{ day.title }}<span>{{ day.date.split(", ")[1].replace(" 2027", "") }}</span></h3>
           <ol>
             <li
-              v-for="(item, index) in day.items"
+              v-for="item in day.items"
               :key="item.time + item.name"
               class="block"
               :class="item.type"
-              :style="slotStyle(item.time, day.items[index + 1]?.time)"
             >
-              <span class="block-time">{{ item.time.split(" – ")[0] }}</span>
+              <span class="block-time">{{ item.time }}</span>
               <span class="block-name">{{ item.name }}</span>
             </li>
           </ol>
@@ -76,7 +75,7 @@ h1 {
 }
 
 .glance {
-  margin-bottom: 3rem;
+  padding-bottom: 3rem;
 }
 
 .legend {
@@ -126,45 +125,44 @@ h1 {
   --fg: var(--ink-mute);
 }
 
-/* Every day shares one time scale (a row per 15 minutes from the earliest
-   start), so the same time sits at the same height in each column and each
-   block extends to the next start time */
+/* One light row per session: its time beside its name */
 .glance-day ol {
   display: grid;
-  grid-template-rows: repeat(var(--slots), 1.375rem);
+  gap: 4px;
   list-style: none;
   padding: 0;
   margin: 0;
 }
 
 .block {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  gap: 0.0625rem;
-  margin: 0 0 3px;
-  padding: 0.25rem 0.75rem;
-  overflow: hidden;
+  display: grid;
+  grid-template-columns: 6.75rem minmax(0, 1fr);
+  gap: 0.75rem;
+  align-items: center;
+  min-height: 3.75rem;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0.5rem 0.875rem;
   border-radius: 2px;
-  font-size: 14px;
-  line-height: 1.3;
+  font-size: 15px;
+  line-height: 1.35;
 }
 
 .block-time {
-  font-size: 12px;
-  font-variant-numeric: tabular-nums;
-  opacity: 0.8;
+  font-size: 14px;
+  white-space: nowrap;
+  --fg: var(--ink-soft);
 }
 
 .block-name {
-  font-weight: 500;
+  font-weight: 700;
 }
 
-/* Colours by kind of session */
-.ceremony { background-color: var(--crimson-deep); --fg: #ffffff; color: #ffffff; }
-.learn { background-color: #6e1423; --fg: var(--plaster); color: var(--plaster); }
-.fun { background-color: var(--gilt); --fg: var(--ink); color: var(--ink); }
-.rest { background-color: var(--plaster-deep); --fg: var(--ink-soft); color: var(--ink-soft); }
+/* Quiet tints by kind of session, all with dark text */
+.ceremony { background-color: #f8dcdc; }
+.learn { background-color: #dde7ee; }
+.fun { background-color: #f6e8c4; }
+.rest { background-color: #ebe8e1; }
 
 @media screen and (max-width: 900px) {
   .glance-days {
@@ -276,7 +274,7 @@ const days = [
     items: [
       { time: "0800 – 1000", name: "STEM Workshops", type: "learn", desc: "A murder mystery workshop in the school laboratories, using DNA fingerprinting and forensic analysis." },
       { time: "1000 – 1030", name: "Preparation for Dialogues and Masterclasses", type: "rest" },
-      { time: "1030 – 1200", name: "Dialogues and Masterclasses", type: "learn", desc: "Masterclasses with Tim Hunt and Thomas Cech. Avi Wigderson’s participation is to be confirmed." },
+      { time: "1030 – 1200", name: "Dialogues and Masterclasses", type: "learn", desc: "Masterclasses with Tim Hunt, Avi Wigderson and Thomas Cech." },
       { time: "1200 – 1300", name: "Lunch", type: "rest" },
       { time: "1300 – 1645", name: "STEM in Action: Learning Journeys", type: "learn", desc: "Learning Journeys include workshops at NUS, behind-the-scenes tours of Singapore Zoo and Bird Paradise, and visits to the Hyundai Motor Group Innovation Center Singapore and the Model Factory at SIMTech." },
       { time: "1700 – 1800", name: "Reflection", type: "learn", desc: "Groups reflect on their Learning Journey and prepare a short presentation." },
@@ -290,24 +288,11 @@ const days = [
       { time: "0930 – 1100", name: "Team Challenge", type: "fun", desc: "Teams compete in egg-drop and bridge-building challenges." },
       { time: "1100 – 1200", name: "Lunch", type: "rest", desc: "Delegates meet their pen pals over lunch." },
       { time: "1200 – 1245", name: "Change into formal clothes", type: "rest", desc: "White shirt with blazer or school uniform." },
-      { time: "1300 – 1500", name: "Keynote Lecture and Q&A", type: "ceremony", desc: "Keynote lecture followed by a Q&A with student moderators. Pat Hanrahan’s participation is to be confirmed." },
-      { time: "1500 – 1600", name: "Poster Exhibition", type: "learn", desc: "Delegates present their posters outside the College Auditorium." },
-      { time: "1600 – 1930", name: "Closing Ceremony and Dinner", type: "ceremony", desc: "The Inspiring Spaces Challenge, closing speeches, prize-giving and a buffet dinner at HortPark." },
+      { time: "1300 – 1500", name: "Keynote Lecture and Q&A", type: "ceremony", desc: "Keynote lecture followed by a Q&A with student moderators." },
+      { time: "1500 – 1545", name: "Poster Exhibition", type: "learn", desc: "Delegates present their posters outside the College Auditorium." },
+      { time: "1545 – 1730", name: "Travel to HortPark", type: "rest", desc: "Delegates travel to HortPark by bus and take group photos there." },
+      { time: "1730 – 1930", name: "Closing Ceremony and Dinner", type: "ceremony", desc: "Closing speeches, reflections from each group, prize-giving and a buffet dinner at HortPark." },
     ],
   },
 ];
-
-// Place each session on a shared 15-minute grid, from "0800 – 0830"
-const toMinutes = (t) => +t.slice(0, 2) * 60 + +t.slice(2);
-const span = (time) => time.split(" – ").map(toMinutes);
-const allTimes = days.flatMap((d) => d.items.map((i) => span(i.time)));
-const dayStart = Math.min(...allTimes.map(([s]) => s));
-const dayEnd = Math.max(...allTimes.map(([, e]) => e));
-const SLOT = 15;
-const totalSlots = Math.ceil((dayEnd - dayStart) / SLOT);
-const slotStyle = (time, nextTime) => {
-  const [start, finish] = span(time);
-  const end = nextTime ? span(nextTime)[0] : finish;
-  return { gridRow: `${(start - dayStart) / SLOT + 1} / ${(end - dayStart) / SLOT + 1}` };
-};
 </script>
