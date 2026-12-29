@@ -3,6 +3,31 @@
 // ISYF 2026 Invited Speakers page.
 export const speakers = [
   {
+    id: "keynote",
+    title: "Keynote Lecture",
+    note: "Day 3",
+    people: [
+      {
+        name: "Professor Thomas Robert Cech",
+        image: "thomas-cech.webp",
+        imagePosition: "78% center",
+        affiliations: [
+          "Distinguished Professor of Biochemistry, Univ. of Colorado Boulder",
+          "Investigator, Howard Hughes Medical Institute",
+        ],
+        honour: "Nobel Prize in Chemistry, 1989",
+        bio: [
+          "After his Ph.D. in chemistry from the University of California, Berkeley and postdoctoral research at the Massachusetts Institute of Technology, Tom Cech joined the faculty of the University of Colorado Boulder in 1978. He became a Howard Hughes Medical Institute (HHMI) investigator in 1988.",
+          "In 1982 Dr. Cech and his research group announced that an RNA molecule from the pond animal Tetrahymena could catalyse biochemical reactions, the first exception to the long-held belief that only proteins could act as enzymes.",
+          "In January 2000, Dr. Cech moved to Maryland as President of HHMI, the United States’ largest private biomedical research organisation. He returned to research and teaching at CU Boulder in 2009, where he also served as the founding Director of the BioFrontiers Institute until 2020.",
+          "His passion for communicating science to the general public led him to write The Catalyst: RNA and the Quest to Unlock Life’s Deepest Secrets (W.W. Norton). The Economist heralded it as one of its Best Books of 2024.",
+          "Dr. Cech’s awards include the Heineken Prize of the Royal Netherlands Academy of Sciences (1988), the Canada Gairdner International Award (1988), the Albert Lasker Basic Medical Research Award (1988), the Nobel Prize in Chemistry (1989) and the National Medal of Science (1995). In 1987 Dr. Cech was elected to the U.S. National Academy of Sciences and also awarded a lifetime professorship by the American Cancer Society. In 2000 he was elected to the National Institute of Medicine. He has received honorary degrees from universities in the U.S., Europe, Russia and South America.",
+          "Outside the laboratory, Dr. Cech enjoys hiking in the mountains, downhill skiing, and cooking.",
+        ],
+      },
+    ],
+  },
+  {
     id: "dialogues",
     title: "Dialogues and Masterclasses",
     note: "Day 1",
@@ -13,7 +38,7 @@ export const speakers = [
         bio: [
           "Professor Xiaodong Chen is a Distinguished University Professor at Nanyang Technological University (NTU), Singapore, where he is a Professor in Materials Science and Engineering, with joint and courtesy appointments in Electrical and Electronic Engineering, Chemistry, and Medicine. His research interests encompass mechanomaterials science and engineering, surface and interface science, flexible electronics technology, and carbon-negative technologies. He has published more than 480 research papers and filed more than 70 patent applications.",
           "Prof. Chen’s outstanding scientific contributions have been recognised with numerous awards, including the Singapore President’s Science Award, Singapore National Research Foundation (NRF) Investigatorship and NRF Fellowship, the Friedrich Wilhelm Bessel Research Award, Dan Maydan Prize in Nanoscience and Nanotechnology, Winner of Falling Walls, and Kabiller Young Investigator.",
-          "Prof. Chen is an elected Fellow of the Royal Society (UK), the German National Academy of Sciences Leopoldina, the Singapore National Academy of Science, and the Academy of Engineering Singapore. He serves on the editorial advisory boards of numerous esteemed international journals, including Advanced Materials, Matter, Chemical Reviews, CCS Chemistry, Small, and Nanoscale Horizons. He is currently the Editor-in-Chief of ACS Nano, a leading international journal in nanoscience and nanotechnology.",
+          "Prof. Chen is an elected Fellow of the Royal Society (UK), the German National Academy of Sciences Leopoldina, the Singapore National Academy of Science, and the Academy of Engineering Singapore. He serves on the editorial advisory boards of numerous esteemed international journals, including Advanced Materials, Matter, Chemical Reviews, CCS Chemistry, Small, and Nanoscale Horizons. He is currently the Editor-in-Chief of ACS Nano, a leading International Journal in Nanoscience and Nanotechnology.",
         ],
       },
       {
@@ -69,27 +94,9 @@ export const speakers = [
         image: "avi-wigderson.jpg",
         honour: "ACM A.M. Turing Award (2023) and Abel Prize (2021)",
         bio: [
-          "Avi Wigderson is the Herbert H. Maass Professor in the School of Mathematics at the Institute for Advanced Study (IAS). He earned his B.Sc. in Computer Science from the Technion in 1980, followed by a Ph.D. in Computer Science from Princeton University in 1983. After completing postdoctoral positions at UC Berkeley, IBM Research, and the Mathematical Sciences Research Institute (MSRI), he joined the Computer Science Department at the Hebrew University in 1986. In 1999, Wigderson became a faculty member at IAS, where he also founded the Computer Science and Discrete Mathematics programme.",
+          "Avi Wigderson is the Herbert H. Maass Professor in the School of Mathematics at the Institute for Advanced Study (IAS), Princeton, New Jersey. He earned his B.Sc. in Computer Science from the Technion in 1980, followed by a Ph.D. in Computer Science from Princeton University in 1983. After completing postdoctoral positions at UC Berkeley, IBM Research, and the Mathematical Sciences Research Institute (MSRI), he joined the Computer Science Department at the Hebrew University in 1986. In 1999, Wigderson became a faculty member at IAS, where he also founded the Computer Science and Discrete Mathematics programme.",
           "His research spans a wide range of areas, including computational complexity theory, algorithms and optimisation, randomness and cryptography, parallel and distributed computation, combinatorics, and graph theory, as well as connections between theoretical computer science, mathematics, and other scientific fields.",
           "Wigderson's influential work has earned him numerous honours, including the 2021 Abel Prize (shared with László Lovász) and the 2023 ACM A.M. Turing Award, recognising both his foundational contributions to the theory of computation and his decades of intellectual leadership in the field.",
-        ],
-      },
-      {
-        name: "Thomas R. Cech, Ph.D.",
-        image: "thomas-cech.webp",
-        imagePosition: "78% center",
-        affiliations: [
-          "Distinguished Professor of Biochemistry, Univ. of Colorado Boulder",
-          "Investigator, Howard Hughes Medical Institute",
-        ],
-        honour: "Nobel Prize in Chemistry, 1989",
-        bio: [
-          "After his Ph.D. in chemistry from the University of California, Berkeley and postdoctoral research at the Massachusetts Institute of Technology, Tom Cech joined the faculty of the University of Colorado Boulder in 1978. He became a Howard Hughes Medical Institute (HHMI) investigator in 1988.",
-          "In 1982 Dr. Cech and his research group announced that an RNA molecule from the pond animal Tetrahymena could catalyse biochemical reactions, the first exception to the long-held belief that only proteins could act as enzymes.",
-          "In January 2000, Dr. Cech moved to Maryland as President of HHMI, the United States’ largest private biomedical research organisation. He returned to research and teaching at CU Boulder in 2009, where he also served as the founding Director of the BioFrontiers Institute until 2020.",
-          "His passion for communicating science to the general public led him to write The Catalyst: RNA and the Quest to Unlock Life’s Deepest Secrets (W.W. Norton). The Economist heralded it as one of its Best Books of 2024.",
-          "Dr. Cech’s awards include the Heineken Prize of the Royal Netherlands Academy of Sciences (1988), the Canada Gairdner International Award (1988), the Albert Lasker Basic Medical Research Award (1988), the Nobel Prize in Chemistry (1989) and the National Medal of Science (1995). In 1987 Dr. Cech was elected to the U.S. National Academy of Sciences and also awarded a lifetime professorship by the American Cancer Society. In 2000 he was elected to the National Institute of Medicine. He has received honorary degrees from universities in the U.S., Europe, Russia and South America.",
-          "Outside the laboratory, Dr. Cech enjoys hiking in the mountains, downhill skiing, and cooking.",
         ],
       },
     ],

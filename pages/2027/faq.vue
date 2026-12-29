@@ -173,7 +173,7 @@ const questions = [
         a: `The theme for ISYF ${year} is “${upcoming.theme}”. It celebrates how science brings people together to question established ideas, respond to emerging challenges and imagine new possibilities. Read more about the theme and our goals on the ${link(useBase(`${year}/about`), "About page")}.`,
       },
       {
-        q: "Will I get to meet Nobel laureates and eminent scientists?",
+        q: "Will I get to meet eminent scientists?",
         a: `Yes! During lectures, masterclasses and dialogues, Nobel laureates and other leading scientists will share their research and tell you how they began their careers. You’ll have time to ask your own questions. Visit the ${link(useBase(`${year}/profiles`), "Profiles page")} for the latest speaker information.`,
       },
     ],

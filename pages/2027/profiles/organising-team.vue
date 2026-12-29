@@ -54,7 +54,7 @@ const teams = [
   {
     id: "ceremonies",
     name: "Ceremonies",
-    description: "The Ceremonies team brings everyone together for the Opening Ceremony, Keynote Lecture and Q&A, and Closing Ceremony and Dinner.",
+    description: "The Ceremonies team brings everyone together for the Keynote Lecture and Q&A, and Closing Ceremony.",
     width: 1440,
     height: 1080,
     pictured: [
@@ -69,9 +69,9 @@ const teams = [
   {
     id: "dialogues-and-masterclasses",
     name: "Dialogues and Masterclasses",
-    description: "The Dialogues & Masterclasses team connects you with scientists, including Nobel laureates, in small-group sessions. You’ll have a chance to ask about their research, hear how they got started and explore new perspectives.",
+    description: "The Dialogues & Masterclasses team connects you with scientists, including Nobel laureates, in small-group sessions. You’ll have a chance to ask the speakers about their research, hear how they got started and explore new perspectives.",
     width: 900,
-    height: 1200,
+    height: 810,
     pictured: [
       "Li Jin Mo Kana",
       "Pang Yuying",
@@ -104,7 +104,7 @@ const teams = [
   {
     id: "recreational-activities",
     name: "Recreational Activities",
-    description: "The Recreational Activities team plans the icebreakers and the Amazing Race around Hwa Chong Institution. You’ll solve challenges with your group and get to know students from other schools.",
+    description: "The Recreational Activities team plans the icebreakers and the Amazing Race around Hwa Chong Institution. Participants get to solve challenges in groups and get to know students from other schools.",
     width: 1440,
     height: 1080,
     pictured: [

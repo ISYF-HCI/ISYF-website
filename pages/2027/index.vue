@@ -26,7 +26,7 @@
 
         <p>A very warm welcome to the 19th International Science Youth Forum (ISYF) @ Hwa Chong Institution, taking place from 5 to 7 January 2027!</p>
 
-        <p>Over three days, young budding scientists from across Singapore will have the opportunity to engage with eminent researchers from around the world. Through lectures, masterclasses, hands-on activities and learning journeys, we hope you will exchange ideas, broaden your perspectives and forge meaningful friendships with fellow delegates.</p>
+        <p>Over three days, young budding scientists from across Singapore will have the opportunity to engage with eminent scientists from Singapore and around the world. Through lectures, masterclasses, hands-on activities and learning journeys, we hope you will exchange ideas, broaden your perspectives and forge meaningful friendships with fellow delegates.</p>
 
         <p>This year’s theme is <strong>“Inspiring Discovery, Connecting Humanity”.</strong></p>
 
@@ -252,7 +252,7 @@ const highlights = [
   {
     day: "Day 2",
     title: "STEM Workshop and Learning Journeys",
-    text: "Put your scientific skills to the test by solving a murder mystery through DNA fingerprinting, and explore cutting-edge research at leading research facilities across Singapore.",
+    text: "Put your scientific skills to the test by solving a murder mystery through DNA fingerprinting, and explore cutting-edge research at leading research facilities at various institutions.",
   },
   {
     day: "Day 3",

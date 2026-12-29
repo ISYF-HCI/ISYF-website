@@ -274,7 +274,7 @@ const days = [
     items: [
       { time: "0800 – 1000", name: "STEM Workshops", type: "learn", desc: "A murder mystery workshop in the school laboratories, using DNA fingerprinting and forensic analysis." },
       { time: "1000 – 1030", name: "Preparation for Dialogues and Masterclasses", type: "rest" },
-      { time: "1030 – 1200", name: "Dialogues and Masterclasses", type: "learn", desc: "Masterclasses with Tim Hunt, Avi Wigderson and Thomas Cech." },
+      { time: "1030 – 1200", name: "Dialogues and Masterclasses", type: "learn", desc: "Masterclasses with Tim Hunt and Avi Wigderson." },
       { time: "1200 – 1300", name: "Lunch", type: "rest" },
       { time: "1300 – 1645", name: "STEM in Action: Learning Journeys", type: "learn", desc: "Learning Journeys include workshops at NUS, behind-the-scenes tours of Singapore Zoo and Bird Paradise, and visits to the Hyundai Motor Group Innovation Center Singapore and the Model Factory at SIMTech." },
       { time: "1700 – 1800", name: "Reflection", type: "learn", desc: "Groups reflect on their Learning Journey and prepare a short presentation." },
@@ -288,7 +288,7 @@ const days = [
       { time: "0930 – 1100", name: "Team Challenge", type: "fun", desc: "Teams compete in egg-drop and bridge-building challenges." },
       { time: "1100 – 1200", name: "Lunch", type: "rest", desc: "Delegates meet their pen pals over lunch." },
       { time: "1200 – 1245", name: "Change into formal clothes", type: "rest", desc: "White shirt with blazer or school uniform." },
-      { time: "1300 – 1500", name: "Keynote Lecture and Q&A", type: "ceremony", desc: "Keynote lecture followed by a Q&A with student moderators." },
+      { time: "1300 – 1500", name: "Keynote Lecture and Q&A", type: "ceremony", desc: "Keynote lecture by Professor Thomas Robert Cech, followed by a Q&A with student moderators." },
       { time: "1500 – 1545", name: "Poster Exhibition", type: "learn", desc: "Delegates present their posters outside the College Auditorium." },
       { time: "1545 – 1730", name: "Travel to HortPark", type: "rest", desc: "Delegates travel to HortPark by bus and take group photos there." },
       { time: "1730 – 1930", name: "Closing Ceremony and Dinner", type: "ceremony", desc: "Closing speeches, reflections from each group, prize-giving and a buffet dinner at HortPark." },
