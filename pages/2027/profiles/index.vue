@@ -2,17 +2,17 @@
   <div>
     <h1>Profiles</h1>
     <p class="lede">
-      Meet the Nobel laureates and eminent scientists joining ISYF {{ year }}.
+      Meet the Nobel laureates and eminent scientists at ISYF {{ year }}.
     </p>
 
     <SpeakerProfiles :groups="speakers" />
 
     <section class="ruled">
       <p class="more">
-        Looking for more?
-        <a :href="useBase(`${year}/programme`)">See when they speak on the Programme page</a>
-        or
-        <a :href="useBase('laureates')">browse every Nobel laureate and scientist ISYF has welcomed</a>.
+        View the
+        <a :href="useBase(`${year}/programme`)">ISYF {{ year }} programme</a>
+        for session times, or see
+        <a :href="useBase('laureates')">all Nobel laureates and eminent scientists who have come to ISYF</a>.
       </p>
     </section>
   </div>
