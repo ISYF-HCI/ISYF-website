@@ -257,8 +257,8 @@ const days = [
     title: "Day 1",
     date: "Tuesday, 5 January 2027",
     items: [
-      { time: "0800 – 0830", name: "Registration and poster collection", type: "rest" },
-      { time: "0830 – 0900", name: "Opening Ceremony", type: "ceremony", desc: "Opening address by the Co-Chairpersons, followed by a briefing on the schedule and safety." },
+      { time: "0800 – 0815", name: "Registration and poster collection", type: "rest", desc: "Please arrive by 0800." },
+      { time: "0815 – 0900", name: "Opening Ceremony", type: "ceremony", desc: "Opening address by the Co-Chairpersons, followed by a briefing on the schedule and safety. Mass photo from 0845 to 0900." },
       { time: "0900 – 1000", name: "Icebreakers", type: "fun", desc: "Get to know your group by playing Spice Potato, 50/50 and What’s in the Box." },
       { time: "1000 – 1030", name: "Preparation for Dialogues and Masterclasses", type: "rest" },
       { time: "1030 – 1200", name: "Dialogues and Masterclasses", type: "learn", desc: "Small-group sessions with Chen Xiaodong, Liu Bin, Wee Hwee Lin, Li Jingmei and Jason Png." },
