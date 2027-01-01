@@ -258,7 +258,7 @@ const days = [
     date: "Tuesday, 5 January 2027",
     items: [
       { time: "0745 – 0800", name: "Registration and poster collection", type: "rest" },
-      { time: "0815 – 0900", name: "Opening Ceremony", type: "ceremony", desc: "Opening address by the Co-Chairpersons, followed by a briefing on the schedule and safety. Mass photo from 0845 to 0900." },
+      { time: "0800 – 0900", name: "Opening Ceremony", type: "ceremony", desc: "Opening address by the Co-Chairpersons, followed by a briefing on the schedule and safety. Mass photo from 0845 to 0900." },
       { time: "0900 – 1000", name: "Icebreakers", type: "fun", desc: "Get to know your group by playing Spice Potato, 50/50 and What’s in the Box." },
       { time: "1000 – 1030", name: "Preparation for Dialogues and Masterclasses", type: "rest" },
       { time: "1030 – 1200", name: "Dialogues and Masterclasses", type: "learn", desc: "Small-group sessions with Chen Xiaodong, Liu Bin, Wee Hwee Lin, Li Jingmei and Jason Png." },
@@ -288,7 +288,7 @@ const days = [
       { time: "0930 – 1100", name: "Team Challenge", type: "fun", desc: "Teams compete in egg-drop and bridge-building challenges." },
       { time: "1100 – 1200", name: "Lunch", type: "rest", desc: "Delegates meet their pen pals over lunch." },
       { time: "1200 – 1245", name: "Change into formal clothes", type: "rest", desc: "White shirt with blazer or school uniform." },
-      { time: "1300 – 1500", name: "Keynote Lecture and Q&A", type: "ceremony", desc: "Keynote lecture by Professor Thomas Robert Cech, followed by a Q&A with student moderators." },
+      { time: "1300 – 1500", name: "Keynote Lecture and Q&A", type: "ceremony", desc: "Keynote lecture by Professor Thomas Cech, followed by a Q&A with student moderators." },
       { time: "1500 – 1545", name: "Poster Exhibition", type: "learn", desc: "Delegates present their posters outside the College Auditorium." },
       { time: "1545 – 1730", name: "Travel to HortPark", type: "rest", desc: "Delegates travel to HortPark by bus and take group photos there." },
       { time: "1730 – 1930", name: "Closing Ceremony and Dinner", type: "ceremony", desc: "Closing speeches, reflections from each group, prize-giving and a buffet dinner at HortPark." },
