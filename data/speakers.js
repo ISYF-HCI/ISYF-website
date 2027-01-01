@@ -8,7 +8,7 @@ export const speakers = [
     note: "Day 3",
     people: [
       {
-        name: "Professor Thomas Robert Cech",
+        name: "Professor Thomas Cech",
         image: "thomas-cech.webp",
         imagePosition: "78% center",
         affiliations: [
